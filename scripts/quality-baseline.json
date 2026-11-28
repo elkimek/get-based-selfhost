@@ -1,0 +1,13 @@
+{
+  "inlineEventAttributes": 0,
+  "windowReferences": 0,
+  "windowGlobalAssignments": 0,
+  "legacyWindowGlobalAssignments": 0,
+  "viewRuntimeBridgeConsumers": 0,
+  "viewRuntimeBridgeLookups": 0,
+  "labStateAppFiles": 0,
+  "labStateTestFiles": 0,
+  "largeJsFilesOver800Lines": 0,
+  "nearCapJsFilesAtLeast790Lines": 13,
+  "maxJsFileLines": 798
+}

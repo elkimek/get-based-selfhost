@@ -1,0 +1,5 @@
+{
+  "description": "Maximum strictNullChecks diagnostics per file. New files and per-file growth fail the ratchet.",
+  "totalDiagnostics": 0,
+  "files": {}
+}

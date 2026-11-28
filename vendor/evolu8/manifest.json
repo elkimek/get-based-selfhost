@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "packages": {
+    "@evolu/common": {
+      "version": "8.7.0",
+      "integrity": "sha512-52bfvAJZaOmAAmiaOdkGn4MtYbIK1xf5sSb9fjzdRRAD6XbJtRT4yqlJ5MxBacsUHDtMXjUW02XgYlbUXyJ04A=="
+    },
+    "@evolu/web": {
+      "version": "3.1.0",
+      "integrity": "sha512-QldJ28/5TpZoOcgCOHckqWdn8ykJEp8a0dLWQ0NFPCQjfMZXDoCLOLAD3h+AFxgFF7mR/NSP86yCiMm/KLB+pA=="
+    },
+    "@evolu/sqlite-wasm": {
+      "version": "2.2.4",
+      "integrity": "sha512-/JOYGFN93QspD2C8HVxVgBUlFWqJ1IpaVuIhEB53u4+ZvE+D3LjpNHDYiwZgf0n7VaH2U85OY5eV3wUrWc3scg=="
+    },
+    "rolldown": {
+      "version": "1.2.12",
+      "integrity": "sha512-8wafseiaG80xmXSfqidUNqZcylTlhmPZZt+za2m+js2sFZ8dTNlhIOV2WcbIPx2hgwPBJpEUGFAMZ9bgBBLTSQ=="
+    }
+  },
+  "bundles": [
+    {
+      "entry": "scripts/vendor-entries/evolu8.js",
+      "output": "vendor/evolu8/evolu-bundle.js",
+      "sha256": "d48fd23aaa1f5f9610d4b5baf9154ca107558b3d045ab1fd272b751a665e8a5d"
+    },
+    {
+      "entry": "scripts/vendor-entries/evolu8-db-worker.js",
+      "output": "vendor/evolu8/Db.worker.js",
+      "sha256": "e2cd4f42eb4e870f1be57d86a76e5a509a1f96f2e3ba3181cda38ea7ff7b3817"
+    },
+    {
+      "entry": "scripts/vendor-entries/evolu8-shared-worker.js",
+      "output": "vendor/evolu8/Shared.worker.js",
+      "sha256": "9ef44230768f3e3d43d84d616b1f36d93a74481b5e8e43ecb6f8ec02192bc042"
+    }
+  ],
+  "assets": [
+    {
+      "source": "node_modules/@evolu/sqlite-wasm/sqlite-wasm/jswasm/sqlite3-bundler-friendly.mjs",
+      "output": "vendor/evolu8/sqlite3-bundler-friendly.mjs",
+      "sha256": "1d1cea8bbf10d173ab29d003e1197db2aca7f29a23a7a4320f5cfe77ce4e3243"
+    },
+    {
+      "source": "node_modules/@evolu/sqlite-wasm/sqlite-wasm/jswasm/sqlite3-opfs-async-proxy.js",
+      "output": "vendor/evolu8/sqlite3-opfs-async-proxy.js",
+      "sha256": "cf58af5a6384d81dc958fd7933be7517d6521e51918c629be2686b6713d656dd"
+    },
+    {
+      "source": "node_modules/@evolu/sqlite-wasm/sqlite-wasm/jswasm/sqlite3-worker1-bundler-friendly.mjs",
+      "output": "vendor/evolu8/sqlite3-worker1-bundler-friendly.mjs",
+      "sha256": "7b771d35011172c6e24cafad78dec56704fc36584715d633adab8d8af7bea259"
+    },
+    {
+      "source": "node_modules/@evolu/sqlite-wasm/sqlite-wasm/jswasm/sqlite3.wasm",
+      "output": "vendor/evolu8/sqlite3.wasm",
+      "sha256": "e0e94e4ac5221c19aefe7e59fe88ceab93bff56ec1d966c21c6cf39ac0f26735"
+    }
+  ]
+}

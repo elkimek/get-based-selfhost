@@ -1,0 +1,30 @@
+version: 2
+updates:
+  # npm — package.json/package-lock.json dependencies. Pinned browser copies
+  # under vendor/ are also submitted to the dependency graph by
+  # supply-chain.yml so they receive alerts; their version bumps stay manual.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      vitest:
+        patterns:
+          - "vitest"
+          - "@vitest/*"
+      types:
+        patterns:
+          - "@types/*"
+        update-types:
+          - patch
+          - minor
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      codeql:
+        patterns:
+          - "github/codeql-action/*"

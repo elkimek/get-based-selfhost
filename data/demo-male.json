@@ -1,0 +1,5084 @@
+{
+  "_source": "demo",
+  "version": 3,
+  "exportedAt": "2026-08-07T12:00:00.000Z",
+  "entries": [
+    {
+      "date": "2024-04-15",
+      "file": null,
+      "markers": {
+        "vitamins.vitaminA": 1.92,
+        "biochemistry.cystatinC": 0.79,
+        "hormones.igf1": 188,
+        "electrolytes.magnesiumRBC": 2.24,
+        "thyroid.t3total": 1.67,
+        "vitamins.vitaminD3": 91.7,
+        "hematology.pdw": 14.7,
+        "boneMetabolism.osteocalcin": 21.4,
+        "biochemistry.gfrCystatin": 1.76,
+        "hormones.progesterone": 0.3,
+        "hormones.dht": 1.51,
+        "thyroid.t4total": 99.6,
+        "fattyAcids.palmiticC16": 30.7,
+        "fattyAcids.stearicC18": 12.9,
+        "fattyAcids.oleicC18_1": 23.6,
+        "fattyAcids.linoleicC18_2": 19.9,
+        "fattyAcids.glaC18_3": 0.18,
+        "fattyAcids.arachidonicC20_4": 6.64,
+        "fattyAcids.dglaC20_3": 1.1,
+        "fattyAcids.alaC18_3": 0.85,
+        "fattyAcids.epaC20_5": 2.64,
+        "fattyAcids.dpaC22_5": 1.66,
+        "fattyAcids.dhaC22_6": 3.67,
+        "fattyAcids.omega3Index": 6.26,
+        "fattyAcids.omega6to3Ratio": 2.91,
+        "fattyAcids.membraneFluidity": 6.88,
+        "fattyAcids.mentalResilience": 0.76
+      },
+      "markerSources": {
+        "vitamins.vitaminA": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "biochemistry.cystatinC": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "hormones.igf1": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "electrolytes.magnesiumRBC": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "thyroid.t3total": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "vitamins.vitaminD3": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "hematology.pdw": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "boneMetabolism.osteocalcin": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "biochemistry.gfrCystatin": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "hormones.progesterone": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "hormones.dht": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "thyroid.t4total": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "fattyAcids.palmiticC16": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "fattyAcids.stearicC18": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "fattyAcids.oleicC18_1": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "fattyAcids.linoleicC18_2": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "fattyAcids.glaC18_3": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "fattyAcids.arachidonicC20_4": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "fattyAcids.dglaC20_3": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "fattyAcids.alaC18_3": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "fattyAcids.epaC20_5": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "fattyAcids.dpaC22_5": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "fattyAcids.dhaC22_6": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "fattyAcids.omega3Index": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "fattyAcids.omega6to3Ratio": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "fattyAcids.membraneFluidity": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        },
+        "fattyAcids.mentalResilience": {
+          "file": "2024-Q2 specialty + comprehensive panel.pdf",
+          "at": 1713168000000
+        }
+      }
+    },
+    {
+      "date": "2024-12-08",
+      "file": null,
+      "markers": {
+        "iron.transferrinSat": 34.5,
+        "hormones.estradiol": 86.3,
+        "electrolytes.copper": 14.9,
+        "electrolytes.zinc": 12.3,
+        "lipids.apoAI": 1.16,
+        "lipids.apoB": 0.98,
+        "proteins.ceruloplasmin": 0.22,
+        "vitamins.vitaminA": 1.94,
+        "tumorMarkers.psa": 0.36,
+        "biochemistry.cystatinC": 0.8,
+        "hormones.igf1": 189,
+        "electrolytes.magnesiumRBC": 2.24,
+        "thyroid.t3total": 1.68,
+        "vitamins.vitaminD3": 92.4,
+        "hematology.pdw": 14.3,
+        "boneMetabolism.osteocalcin": 21.5,
+        "biochemistry.gfrCystatin": 1.83,
+        "hormones.progesterone": 0.29,
+        "hormones.dht": 1.57,
+        "thyroid.t4total": 99,
+        "fattyAcids.palmiticC16": 29.9,
+        "fattyAcids.stearicC18": 12.9,
+        "fattyAcids.oleicC18_1": 23.3,
+        "fattyAcids.linoleicC18_2": 19.7,
+        "fattyAcids.glaC18_3": 0.17,
+        "fattyAcids.arachidonicC20_4": 6.52,
+        "fattyAcids.dglaC20_3": 1.09,
+        "fattyAcids.alaC18_3": 0.83,
+        "fattyAcids.epaC20_5": 2.59,
+        "fattyAcids.dpaC22_5": 1.69,
+        "fattyAcids.dhaC22_6": 3.66,
+        "fattyAcids.omega3Index": 6.28,
+        "fattyAcids.omega6to3Ratio": 2.81,
+        "fattyAcids.membraneFluidity": 6.99,
+        "fattyAcids.mentalResilience": 0.74
+      },
+      "markerSources": {
+        "iron.transferrinSat": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "hormones.estradiol": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "electrolytes.copper": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "electrolytes.zinc": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "lipids.apoAI": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "lipids.apoB": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1733645100000
+        },
+        "proteins.ceruloplasmin": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "vitamins.vitaminA": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "tumorMarkers.psa": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "biochemistry.cystatinC": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "hormones.igf1": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "electrolytes.magnesiumRBC": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "thyroid.t3total": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "vitamins.vitaminD3": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "hematology.pdw": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "boneMetabolism.osteocalcin": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "biochemistry.gfrCystatin": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "hormones.progesterone": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "hormones.dht": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "thyroid.t4total": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "fattyAcids.palmiticC16": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "fattyAcids.stearicC18": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "fattyAcids.oleicC18_1": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "fattyAcids.linoleicC18_2": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "fattyAcids.glaC18_3": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "fattyAcids.arachidonicC20_4": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "fattyAcids.dglaC20_3": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "fattyAcids.alaC18_3": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "fattyAcids.epaC20_5": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "fattyAcids.dpaC22_5": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "fattyAcids.dhaC22_6": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "fattyAcids.omega3Index": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "fattyAcids.omega6to3Ratio": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "fattyAcids.membraneFluidity": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        },
+        "fattyAcids.mentalResilience": {
+          "file": "2024-Q4 follow-up + specialty panel.pdf",
+          "at": 1733644800000
+        }
+      }
+    },
+    {
+      "date": "2025-03-15",
+      "markers": {
+        "biochemistry.glucose": 4.8,
+        "biochemistry.urea": 5.9,
+        "biochemistry.creatinine": 82,
+        "biochemistry.egfr": 1.65,
+        "biochemistry.uricAcid": 345,
+        "biochemistry.bilirubinTotal": 12.5,
+        "biochemistry.ast": 0.32,
+        "biochemistry.alt": 0.38,
+        "biochemistry.alp": 1.15,
+        "biochemistry.ggt": 0.42,
+        "biochemistry.ldh": 2.85,
+        "biochemistry.creatineKinase": 2.1,
+        "hormones.testosterone": 18.5,
+        "hormones.freeTestosterone": 68.2,
+        "hormones.shbg": 28.5,
+        "hormones.dheaS": 8.4,
+        "electrolytes.sodium": 141,
+        "electrolytes.potassium": 4.3,
+        "electrolytes.chloride": 103,
+        "electrolytes.calciumTotal": 2.38,
+        "electrolytes.phosphorus": 1.12,
+        "electrolytes.magnesium": 0.78,
+        "lipids.cholesterol": 4.868,
+        "lipids.triglycerides": 0.92,
+        "lipids.hdl": 1.35,
+        "lipids.ldl": 3.1,
+        "lipids.nonHdl": 3.518,
+        "lipids.cholHdlRatio": 3.606,
+        "iron.iron": 18.5,
+        "iron.ferritin": 180,
+        "iron.transferrin": 2.5,
+        "iron.transferrinSat": 29.482,
+        "proteins.hsCRP": 0.8,
+        "proteins.totalProtein": 71.5,
+        "proteins.albumin": 45.2,
+        "thyroid.tsh": 1.5,
+        "thyroid.ft4": 16.8,
+        "thyroid.ft3": 4.5,
+        "vitamins.vitaminD": 42,
+        "diabetes.hba1c": 31,
+        "diabetes.homaIR": 1.109,
+        "coagulation.homocysteine": 11.5,
+        "hematology.wbc": 5.8,
+        "hematology.rbc": 5.12,
+        "hematology.hemoglobin": 152,
+        "hematology.hematocrit": 45.517,
+        "hematology.mcv": 88.9,
+        "hematology.mch": 29.688,
+        "hematology.mchc": 333.943,
+        "hematology.rdwcv": 12.8,
+        "hematology.platelets": 228,
+        "hematology.mpv": 10.2,
+        "differential.neutrophils": 3.35,
+        "differential.lymphocytes": 1.78,
+        "differential.monocytes": 0.48,
+        "differential.eosinophils": 0.14,
+        "differential.basophils": 0.05,
+        "differential.neutrophilsPct": 0.578,
+        "differential.lymphocytesPct": 0.307,
+        "differential.monocytesPct": 0.083,
+        "biochemistry.gfrCystatin": 1.8,
+        "hormones.progesterone": 0.3,
+        "hormones.dht": 1.54,
+        "thyroid.t4total": 99.3,
+        "specialty.glycanAge": 43,
+        "specialty.urinaryIodine": 95,
+        "diabetes.insulin": 5.2
+      },
+      "markerSources": {
+        "biochemistry.glucose": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1742025900000
+        },
+        "biochemistry.urea": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "biochemistry.creatinine": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "biochemistry.egfr": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "biochemistry.uricAcid": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "biochemistry.bilirubinTotal": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "biochemistry.ast": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1742025900000
+        },
+        "biochemistry.alt": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1742025900000
+        },
+        "biochemistry.alp": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "biochemistry.ggt": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "biochemistry.ldh": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "biochemistry.creatineKinase": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1742025900000
+        },
+        "hormones.testosterone": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "hormones.freeTestosterone": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "hormones.shbg": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "hormones.dheaS": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "electrolytes.sodium": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "electrolytes.potassium": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "electrolytes.chloride": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "electrolytes.calciumTotal": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "electrolytes.phosphorus": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "electrolytes.magnesium": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "lipids.cholesterol": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "lipids.triglycerides": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1742025900000
+        },
+        "lipids.hdl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1742025900000
+        },
+        "lipids.ldl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1742025900000
+        },
+        "lipids.nonHdl": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "lipids.cholHdlRatio": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "iron.iron": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "iron.ferritin": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "iron.transferrin": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "iron.transferrinSat": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "proteins.hsCRP": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "proteins.totalProtein": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "proteins.albumin": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "thyroid.tsh": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "thyroid.ft4": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "thyroid.ft3": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "vitamins.vitaminD": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "diabetes.hba1c": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1742025900000
+        },
+        "diabetes.homaIR": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "coagulation.homocysteine": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "hematology.wbc": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "hematology.rbc": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "hematology.hemoglobin": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "hematology.hematocrit": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "hematology.mcv": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "hematology.mch": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "hematology.mchc": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "hematology.rdwcv": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "hematology.platelets": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "hematology.mpv": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "differential.neutrophils": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "differential.lymphocytes": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "differential.monocytes": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "differential.eosinophils": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "differential.basophils": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "differential.neutrophilsPct": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "differential.lymphocytesPct": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "differential.monocytesPct": {
+          "file": "Spring 2025 Complete Panel.pdf",
+          "at": 1742040000000
+        },
+        "biochemistry.gfrCystatin": {
+          "file": "Backfill 2024 historical lab record.pdf",
+          "at": 1742025600000
+        },
+        "hormones.progesterone": {
+          "file": "Backfill 2024 historical lab record.pdf",
+          "at": 1742025600000
+        },
+        "hormones.dht": {
+          "file": "Backfill 2024 historical lab record.pdf",
+          "at": 1742025600000
+        },
+        "thyroid.t4total": {
+          "file": "Backfill 2024 historical lab record.pdf",
+          "at": 1742025600000
+        },
+        "specialty.glycanAge": {
+          "file": "GlycanAge plasma test.pdf",
+          "at": 1742025600000
+        },
+        "specialty.urinaryIodine": {
+          "file": "Urinary iodine spot test.pdf",
+          "at": 1742025600000
+        },
+        "diabetes.insulin": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1742025900000
+        }
+      }
+    },
+    {
+      "date": "2025-03-15",
+      "markers": {
+        "fattyAcids.palmiticC16": 29.8,
+        "fattyAcids.stearicC18": 13.2,
+        "fattyAcids.oleicC18_1": 22.5,
+        "fattyAcids.linoleicC18_2": 20.1,
+        "fattyAcids.glaC18_3": 0.15,
+        "fattyAcids.arachidonicC20_4": 6.8,
+        "fattyAcids.dglaC20_3": 1.02,
+        "fattyAcids.alaC18_3": 0.72,
+        "fattyAcids.epaC20_5": 1.85,
+        "fattyAcids.dpaC22_5": 1.5,
+        "fattyAcids.dhaC22_6": 2.8,
+        "fattyAcids.omega3Index": 4.8,
+        "fattyAcids.omega6to3Ratio": 3.2,
+        "fattyAcids.membraneFluidity": 8.5,
+        "fattyAcids.mentalResilience": 0.65
+      },
+      "markerSources": {
+        "fattyAcids.palmiticC16": {
+          "file": "2025-Q1 fatty-acid add-on panel.pdf",
+          "at": 1742040000000
+        },
+        "fattyAcids.stearicC18": {
+          "file": "2025-Q1 fatty-acid add-on panel.pdf",
+          "at": 1742040000000
+        },
+        "fattyAcids.oleicC18_1": {
+          "file": "2025-Q1 fatty-acid add-on panel.pdf",
+          "at": 1742040000000
+        },
+        "fattyAcids.linoleicC18_2": {
+          "file": "2025-Q1 fatty-acid add-on panel.pdf",
+          "at": 1742040000000
+        },
+        "fattyAcids.glaC18_3": {
+          "file": "2025-Q1 fatty-acid add-on panel.pdf",
+          "at": 1742040000000
+        },
+        "fattyAcids.arachidonicC20_4": {
+          "file": "2025-Q1 fatty-acid add-on panel.pdf",
+          "at": 1742040000000
+        },
+        "fattyAcids.dglaC20_3": {
+          "file": "2025-Q1 fatty-acid add-on panel.pdf",
+          "at": 1742040000000
+        },
+        "fattyAcids.alaC18_3": {
+          "file": "2025-Q1 fatty-acid add-on panel.pdf",
+          "at": 1742040000000
+        },
+        "fattyAcids.epaC20_5": {
+          "file": "2025-Q1 fatty-acid add-on panel.pdf",
+          "at": 1742040000000
+        },
+        "fattyAcids.dpaC22_5": {
+          "file": "2025-Q1 fatty-acid add-on panel.pdf",
+          "at": 1742040000000
+        },
+        "fattyAcids.dhaC22_6": {
+          "file": "2025-Q1 fatty-acid add-on panel.pdf",
+          "at": 1742040000000
+        },
+        "fattyAcids.omega3Index": {
+          "file": "2025-Q1 fatty-acid add-on panel.pdf",
+          "at": 1742040000000
+        },
+        "fattyAcids.omega6to3Ratio": {
+          "file": "2025-Q1 fatty-acid add-on panel.pdf",
+          "at": 1742040000000
+        },
+        "fattyAcids.membraneFluidity": {
+          "file": "2025-Q1 fatty-acid add-on panel.pdf",
+          "at": 1742040000000
+        },
+        "fattyAcids.mentalResilience": {
+          "file": "2025-Q1 fatty-acid add-on panel.pdf",
+          "at": 1742040000000
+        }
+      }
+    },
+    {
+      "date": "2025-06-01",
+      "markers": {
+        "lipids.ldl": 4.5,
+        "lipids.apoB": 1.32,
+        "lipids.hdl": 1.05,
+        "lipids.triglycerides": 1.95,
+        "diabetes.hba1c": 37,
+        "biochemistry.glucose": 5.4,
+        "diabetes.insulin": 14,
+        "biochemistry.creatineKinase": 2.5,
+        "biochemistry.alt": 0.65,
+        "biochemistry.ast": 0.42,
+        "diabetes.homaIR": 3.36,
+        "lipids.cholesterol": 6.436,
+        "lipids.nonHdl": 5.386,
+        "lipids.cholHdlRatio": 6.13
+      },
+      "context": {
+        "fasting": true,
+        "sampleTime": "08:05"
+      },
+      "markerSources": {
+        "lipids.ldl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1748765100000
+        },
+        "lipids.apoB": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1748765100000
+        },
+        "lipids.hdl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1748765100000
+        },
+        "lipids.triglycerides": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1748765100000
+        },
+        "diabetes.hba1c": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1748765100000
+        },
+        "biochemistry.glucose": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1748765100000
+        },
+        "diabetes.insulin": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1748765100000
+        },
+        "biochemistry.creatineKinase": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1748765100000
+        },
+        "biochemistry.alt": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1748765100000
+        },
+        "biochemistry.ast": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1748765100000
+        }
+      }
+    },
+    {
+      "date": "2025-07-20",
+      "markers": {
+        "biochemistry.glucose": 5.316,
+        "biochemistry.urea": 6.2,
+        "biochemistry.creatinine": 85,
+        "biochemistry.egfr": 1.58,
+        "biochemistry.uricAcid": 362,
+        "biochemistry.bilirubinTotal": 11.8,
+        "biochemistry.ast": 0.403,
+        "biochemistry.alt": 0.625,
+        "biochemistry.alp": 1.2,
+        "biochemistry.ggt": 0.55,
+        "biochemistry.ldh": 2.92,
+        "biochemistry.creatineKinase": 2.416,
+        "hormones.testosterone": 16.2,
+        "hormones.freeTestosterone": 64.5,
+        "hormones.shbg": 26.8,
+        "hormones.dheaS": 7.8,
+        "hormones.estradiol": 72.5,
+        "electrolytes.sodium": 140,
+        "electrolytes.potassium": 4.5,
+        "electrolytes.chloride": 102,
+        "electrolytes.calciumTotal": 2.41,
+        "electrolytes.phosphorus": 1.08,
+        "electrolytes.magnesium": 0.82,
+        "electrolytes.copper": 14.2,
+        "electrolytes.zinc": 13.5,
+        "lipids.cholesterol": 6.339,
+        "lipids.triglycerides": 1.866,
+        "lipids.hdl": 1.075,
+        "lipids.ldl": 4.416,
+        "lipids.nonHdl": 5.264,
+        "lipids.cholHdlRatio": 5.897,
+        "lipids.apoAI": 1.25,
+        "lipids.apoB": 1.303,
+        "iron.iron": 20.1,
+        "iron.ferritin": 165,
+        "iron.transferrin": 2.4,
+        "iron.transferrinSat": 33.367,
+        "proteins.hsCRP": 1.2,
+        "proteins.totalProtein": 72.8,
+        "proteins.albumin": 44.8,
+        "proteins.ceruloplasmin": 0.21,
+        "thyroid.tsh": 1.8,
+        "thyroid.ft4": 15.9,
+        "thyroid.ft3": 4.3,
+        "vitamins.vitaminD": 68,
+        "vitamins.vitaminA": 1.85,
+        "diabetes.hba1c": 37,
+        "diabetes.homaIR": 3.008,
+        "tumorMarkers.psa": 0.32,
+        "coagulation.homocysteine": 13,
+        "hematology.wbc": 6.1,
+        "hematology.rbc": 5.2,
+        "hematology.hemoglobin": 155,
+        "hematology.hematocrit": 46.176,
+        "hematology.mcv": 88.8,
+        "hematology.mch": 29.808,
+        "hematology.mchc": 335.672,
+        "hematology.rdwcv": 12.9,
+        "hematology.platelets": 235,
+        "hematology.mpv": 10.5,
+        "differential.neutrophils": 3.6,
+        "differential.lymphocytes": 1.82,
+        "differential.monocytes": 0.45,
+        "differential.eosinophils": 0.18,
+        "differential.basophils": 0.05,
+        "differential.neutrophilsPct": 0.59,
+        "differential.lymphocytesPct": 0.298,
+        "differential.monocytesPct": 0.074,
+        "specialty.glycanAge": 42,
+        "specialty.urinaryIodine": 130,
+        "diabetes.insulin": 12.733
+      },
+      "markerSources": {
+        "biochemistry.glucose": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1752998700000
+        },
+        "biochemistry.urea": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "biochemistry.creatinine": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "biochemistry.egfr": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "biochemistry.uricAcid": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "biochemistry.bilirubinTotal": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "biochemistry.ast": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1752998700000
+        },
+        "biochemistry.alt": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1752998700000
+        },
+        "biochemistry.alp": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "biochemistry.ggt": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "biochemistry.ldh": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "biochemistry.creatineKinase": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1752998700000
+        },
+        "hormones.testosterone": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "hormones.freeTestosterone": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "hormones.shbg": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "hormones.dheaS": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "hormones.estradiol": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "electrolytes.sodium": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "electrolytes.potassium": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "electrolytes.chloride": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "electrolytes.calciumTotal": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "electrolytes.phosphorus": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "electrolytes.magnesium": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "electrolytes.copper": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "electrolytes.zinc": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "lipids.cholesterol": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "lipids.triglycerides": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1752998700000
+        },
+        "lipids.hdl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1752998700000
+        },
+        "lipids.ldl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1752998700000
+        },
+        "lipids.nonHdl": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "lipids.cholHdlRatio": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "lipids.apoAI": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "lipids.apoB": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1752998700000
+        },
+        "iron.iron": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "iron.ferritin": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "iron.transferrin": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "iron.transferrinSat": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "proteins.hsCRP": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "proteins.totalProtein": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "proteins.albumin": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "proteins.ceruloplasmin": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "thyroid.tsh": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "thyroid.ft4": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "thyroid.ft3": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "vitamins.vitaminD": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "vitamins.vitaminA": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "diabetes.hba1c": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1752998700000
+        },
+        "diabetes.homaIR": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "tumorMarkers.psa": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "coagulation.homocysteine": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "hematology.wbc": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "hematology.rbc": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "hematology.hemoglobin": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "hematology.hematocrit": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "hematology.mcv": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "hematology.mch": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "hematology.mchc": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "hematology.rdwcv": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "hematology.platelets": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "hematology.mpv": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "differential.neutrophils": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "differential.lymphocytes": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "differential.monocytes": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "differential.eosinophils": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "differential.basophils": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "differential.neutrophilsPct": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "differential.lymphocytesPct": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "differential.monocytesPct": {
+          "file": "Summer 2025 Panel.pdf",
+          "at": 1753012800000
+        },
+        "specialty.glycanAge": {
+          "file": "GlycanAge plasma test.pdf",
+          "at": 1752998400000
+        },
+        "specialty.urinaryIodine": {
+          "file": "Urinary iodine spot test.pdf",
+          "at": 1752998400000
+        },
+        "diabetes.insulin": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1752998700000
+        }
+      }
+    },
+    {
+      "date": "2025-07-29",
+      "markers": {
+        "lipids.ldl": 4.4,
+        "lipids.apoB": 1.3,
+        "lipids.hdl": 1.08,
+        "lipids.triglycerides": 1.85,
+        "diabetes.hba1c": 37,
+        "biochemistry.glucose": 5.3,
+        "diabetes.insulin": 12.5,
+        "biochemistry.creatineKinase": 2.4,
+        "biochemistry.alt": 0.62,
+        "biochemistry.ast": 0.4,
+        "diabetes.homaIR": 2.944,
+        "lipids.cholesterol": 6.321,
+        "lipids.nonHdl": 5.241,
+        "lipids.cholHdlRatio": 5.853
+      },
+      "context": {
+        "fasting": true,
+        "sampleTime": "08:05"
+      },
+      "markerSources": {
+        "lipids.ldl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1753776300000
+        },
+        "lipids.apoB": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1753776300000
+        },
+        "lipids.hdl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1753776300000
+        },
+        "lipids.triglycerides": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1753776300000
+        },
+        "diabetes.hba1c": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1753776300000
+        },
+        "biochemistry.glucose": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1753776300000
+        },
+        "diabetes.insulin": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1753776300000
+        },
+        "biochemistry.creatineKinase": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1753776300000
+        },
+        "biochemistry.alt": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1753776300000
+        },
+        "biochemistry.ast": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1753776300000
+        }
+      }
+    },
+    {
+      "date": "2025-09-25",
+      "markers": {
+        "lipids.ldl": 2.55,
+        "lipids.apoB": 0.9,
+        "lipids.hdl": 1.12,
+        "lipids.triglycerides": 1.65,
+        "diabetes.hba1c": 39,
+        "biochemistry.glucose": 5.4,
+        "diabetes.insulin": 12,
+        "biochemistry.creatineKinase": 2.9,
+        "biochemistry.alt": 0.72,
+        "biochemistry.ast": 0.44,
+        "diabetes.homaIR": 2.88,
+        "lipids.cholesterol": 4.42,
+        "lipids.nonHdl": 3.3,
+        "lipids.cholHdlRatio": 3.946
+      },
+      "context": {
+        "fasting": true,
+        "sampleTime": "08:05"
+      },
+      "markerSources": {
+        "lipids.ldl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1758787500000
+        },
+        "lipids.apoB": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1758787500000
+        },
+        "lipids.hdl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1758787500000
+        },
+        "lipids.triglycerides": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1758787500000
+        },
+        "diabetes.hba1c": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1758787500000
+        },
+        "biochemistry.glucose": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1758787500000
+        },
+        "diabetes.insulin": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1758787500000
+        },
+        "biochemistry.creatineKinase": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1758787500000
+        },
+        "biochemistry.alt": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1758787500000
+        },
+        "biochemistry.ast": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1758787500000
+        }
+      }
+    },
+    {
+      "date": "2025-11-10",
+      "markers": {
+        "biochemistry.glucose": 5.321,
+        "biochemistry.urea": 6.5,
+        "biochemistry.creatinine": 84,
+        "biochemistry.egfr": 1.6,
+        "biochemistry.uricAcid": 388,
+        "biochemistry.bilirubinTotal": 10.2,
+        "biochemistry.ast": 0.408,
+        "biochemistry.alt": 0.609,
+        "biochemistry.alp": 1.18,
+        "biochemistry.ggt": 0.68,
+        "biochemistry.ldh": 3.05,
+        "biochemistry.creatineKinase": 3.059,
+        "biochemistry.cystatinC": 0.79,
+        "hormones.testosterone": 14.8,
+        "hormones.freeTestosterone": 66.8,
+        "hormones.shbg": 25.2,
+        "hormones.dheaS": 7.1,
+        "hormones.estradiol": 85.3,
+        "hormones.igf1": 195,
+        "electrolytes.sodium": 139,
+        "electrolytes.potassium": 4.6,
+        "electrolytes.chloride": 101,
+        "electrolytes.calciumTotal": 2.35,
+        "electrolytes.phosphorus": 1.15,
+        "electrolytes.magnesium": 0.88,
+        "electrolytes.magnesiumRBC": 2.18,
+        "electrolytes.copper": 15,
+        "electrolytes.zinc": 12.8,
+        "lipids.cholesterol": 4.326,
+        "lipids.triglycerides": 1.547,
+        "lipids.hdl": 1.152,
+        "lipids.ldl": 2.471,
+        "lipids.nonHdl": 3.174,
+        "lipids.cholHdlRatio": 3.755,
+        "lipids.apoAI": 1.18,
+        "lipids.apoB": 0.868,
+        "iron.iron": 19.2,
+        "iron.ferritin": 155,
+        "iron.transferrin": 2.6,
+        "proteins.hsCRP": 0.9,
+        "proteins.totalProtein": 70.5,
+        "proteins.albumin": 44,
+        "proteins.ceruloplasmin": 0.22,
+        "thyroid.tsh": 2,
+        "thyroid.ft4": 15.5,
+        "thyroid.ft3": 4.4,
+        "thyroid.t3total": 1.72,
+        "vitamins.vitaminD": 95,
+        "vitamins.vitaminD3": 82,
+        "diabetes.hba1c": 39,
+        "diabetes.homaIR": 2.556,
+        "tumorMarkers.psa": 0.35,
+        "coagulation.homocysteine": 10.5,
+        "hematology.wbc": 5.95,
+        "hematology.rbc": 5.28,
+        "hematology.hemoglobin": 158,
+        "hematology.hematocrit": 46.992,
+        "hematology.mcv": 89,
+        "hematology.mch": 29.924,
+        "hematology.mchc": 336.227,
+        "hematology.rdwcv": 13.1,
+        "hematology.platelets": 220,
+        "hematology.mpv": 10.8,
+        "hematology.pdw": 13.5,
+        "differential.neutrophils": 3.45,
+        "differential.lymphocytes": 1.85,
+        "differential.monocytes": 0.42,
+        "differential.eosinophils": 0.16,
+        "differential.basophils": 0.07,
+        "differential.neutrophilsPct": 0.58,
+        "differential.lymphocytesPct": 0.311,
+        "differential.monocytesPct": 0.071,
+        "boneMetabolism.osteocalcin": 22.5,
+        "specialty.glycanAge": 41,
+        "specialty.urinaryIodine": 160,
+        "diabetes.insulin": 10.81,
+        "iron.transferrinSat": 29.421
+      },
+      "markerSources": {
+        "biochemistry.glucose": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1762761900000
+        },
+        "biochemistry.urea": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "biochemistry.creatinine": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "biochemistry.egfr": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "biochemistry.uricAcid": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "biochemistry.bilirubinTotal": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "biochemistry.ast": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1762761900000
+        },
+        "biochemistry.alt": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1762761900000
+        },
+        "biochemistry.alp": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "biochemistry.ggt": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "biochemistry.ldh": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "biochemistry.creatineKinase": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1762761900000
+        },
+        "biochemistry.cystatinC": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "hormones.testosterone": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "hormones.freeTestosterone": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "hormones.shbg": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "hormones.dheaS": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "hormones.estradiol": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "hormones.igf1": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "electrolytes.sodium": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "electrolytes.potassium": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "electrolytes.chloride": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "electrolytes.calciumTotal": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "electrolytes.phosphorus": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "electrolytes.magnesium": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "electrolytes.magnesiumRBC": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "electrolytes.copper": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "electrolytes.zinc": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "lipids.cholesterol": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "lipids.triglycerides": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1762761900000
+        },
+        "lipids.hdl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1762761900000
+        },
+        "lipids.ldl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1762761900000
+        },
+        "lipids.nonHdl": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "lipids.cholHdlRatio": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "lipids.apoAI": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "lipids.apoB": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1762761900000
+        },
+        "iron.iron": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "iron.ferritin": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "iron.transferrin": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "proteins.hsCRP": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "proteins.totalProtein": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "proteins.albumin": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "proteins.ceruloplasmin": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "thyroid.tsh": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "thyroid.ft4": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "thyroid.ft3": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "thyroid.t3total": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "vitamins.vitaminD": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "vitamins.vitaminD3": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "diabetes.hba1c": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1762761900000
+        },
+        "diabetes.homaIR": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "tumorMarkers.psa": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "coagulation.homocysteine": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "hematology.wbc": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "hematology.rbc": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "hematology.hemoglobin": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "hematology.hematocrit": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "hematology.mcv": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "hematology.mch": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "hematology.mchc": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "hematology.rdwcv": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "hematology.platelets": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "hematology.mpv": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "hematology.pdw": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "differential.neutrophils": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "differential.lymphocytes": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "differential.monocytes": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "differential.eosinophils": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "differential.basophils": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "differential.neutrophilsPct": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "differential.lymphocytesPct": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "differential.monocytesPct": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "boneMetabolism.osteocalcin": {
+          "file": "Fall 2025 Panel.pdf",
+          "at": 1762776000000
+        },
+        "specialty.glycanAge": {
+          "file": "GlycanAge plasma test.pdf",
+          "at": 1762761600000
+        },
+        "specialty.urinaryIodine": {
+          "file": "Urinary iodine spot test.pdf",
+          "at": 1762761600000
+        },
+        "diabetes.insulin": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1762761900000
+        }
+      }
+    },
+    {
+      "date": "2025-11-10",
+      "markers": {
+        "fattyAcids.palmiticC16": 27.5,
+        "fattyAcids.stearicC18": 12.8,
+        "fattyAcids.oleicC18_1": 23.2,
+        "fattyAcids.linoleicC18_2": 18.5,
+        "fattyAcids.glaC18_3": 0.18,
+        "fattyAcids.arachidonicC20_4": 5.9,
+        "fattyAcids.dglaC20_3": 1.15,
+        "fattyAcids.alaC18_3": 0.85,
+        "fattyAcids.epaC20_5": 3.2,
+        "fattyAcids.dpaC22_5": 1.95,
+        "fattyAcids.dhaC22_6": 4.5,
+        "fattyAcids.omega3Index": 7.8,
+        "fattyAcids.omega6to3Ratio": 2.1,
+        "fattyAcids.membraneFluidity": 5.8,
+        "fattyAcids.mentalResilience": 0.78
+      },
+      "markerSources": {
+        "fattyAcids.palmiticC16": {
+          "file": "2025-Q4 fatty-acid add-on panel.pdf",
+          "at": 1762776000000
+        },
+        "fattyAcids.stearicC18": {
+          "file": "2025-Q4 fatty-acid add-on panel.pdf",
+          "at": 1762776000000
+        },
+        "fattyAcids.oleicC18_1": {
+          "file": "2025-Q4 fatty-acid add-on panel.pdf",
+          "at": 1762776000000
+        },
+        "fattyAcids.linoleicC18_2": {
+          "file": "2025-Q4 fatty-acid add-on panel.pdf",
+          "at": 1762776000000
+        },
+        "fattyAcids.glaC18_3": {
+          "file": "2025-Q4 fatty-acid add-on panel.pdf",
+          "at": 1762776000000
+        },
+        "fattyAcids.arachidonicC20_4": {
+          "file": "2025-Q4 fatty-acid add-on panel.pdf",
+          "at": 1762776000000
+        },
+        "fattyAcids.dglaC20_3": {
+          "file": "2025-Q4 fatty-acid add-on panel.pdf",
+          "at": 1762776000000
+        },
+        "fattyAcids.alaC18_3": {
+          "file": "2025-Q4 fatty-acid add-on panel.pdf",
+          "at": 1762776000000
+        },
+        "fattyAcids.epaC20_5": {
+          "file": "2025-Q4 fatty-acid add-on panel.pdf",
+          "at": 1762776000000
+        },
+        "fattyAcids.dpaC22_5": {
+          "file": "2025-Q4 fatty-acid add-on panel.pdf",
+          "at": 1762776000000
+        },
+        "fattyAcids.dhaC22_6": {
+          "file": "2025-Q4 fatty-acid add-on panel.pdf",
+          "at": 1762776000000
+        },
+        "fattyAcids.omega3Index": {
+          "file": "2025-Q4 fatty-acid add-on panel.pdf",
+          "at": 1762776000000
+        },
+        "fattyAcids.omega6to3Ratio": {
+          "file": "2025-Q4 fatty-acid add-on panel.pdf",
+          "at": 1762776000000
+        },
+        "fattyAcids.membraneFluidity": {
+          "file": "2025-Q4 fatty-acid add-on panel.pdf",
+          "at": 1762776000000
+        },
+        "fattyAcids.mentalResilience": {
+          "file": "2025-Q4 fatty-acid add-on panel.pdf",
+          "at": 1762776000000
+        }
+      }
+    },
+    {
+      "date": "2025-11-22",
+      "markers": {
+        "lipids.ldl": 2.45,
+        "lipids.apoB": 0.86,
+        "lipids.hdl": 1.16,
+        "lipids.triglycerides": 1.52,
+        "diabetes.hba1c": 39,
+        "biochemistry.glucose": 5.3,
+        "diabetes.insulin": 10.5,
+        "biochemistry.creatineKinase": 3.1,
+        "biochemistry.alt": 0.58,
+        "biochemistry.ast": 0.4,
+        "diabetes.homaIR": 2.473,
+        "lipids.cholesterol": 4.301,
+        "lipids.nonHdl": 3.141,
+        "lipids.cholHdlRatio": 3.708
+      },
+      "context": {
+        "fasting": true,
+        "sampleTime": "08:05"
+      },
+      "markerSources": {
+        "lipids.ldl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1763798700000
+        },
+        "lipids.apoB": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1763798700000
+        },
+        "lipids.hdl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1763798700000
+        },
+        "lipids.triglycerides": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1763798700000
+        },
+        "diabetes.hba1c": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1763798700000
+        },
+        "biochemistry.glucose": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1763798700000
+        },
+        "diabetes.insulin": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1763798700000
+        },
+        "biochemistry.creatineKinase": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1763798700000
+        },
+        "biochemistry.alt": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1763798700000
+        },
+        "biochemistry.ast": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1763798700000
+        }
+      }
+    },
+    {
+      "date": "2026-01-19",
+      "markers": {
+        "lipids.ldl": 2.4,
+        "lipids.apoB": 0.84,
+        "lipids.hdl": 1.18,
+        "lipids.triglycerides": 1.42,
+        "diabetes.hba1c": 38,
+        "biochemistry.glucose": 5.25,
+        "diabetes.insulin": 10,
+        "biochemistry.creatineKinase": 2.6,
+        "biochemistry.alt": 0.55,
+        "biochemistry.ast": 0.36,
+        "diabetes.homaIR": 2.333,
+        "lipids.cholesterol": 4.225,
+        "lipids.nonHdl": 3.045,
+        "lipids.cholHdlRatio": 3.581
+      },
+      "context": {
+        "fasting": true,
+        "sampleTime": "08:05"
+      },
+      "markerSources": {
+        "lipids.ldl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1768809900000
+        },
+        "lipids.apoB": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1768809900000
+        },
+        "lipids.hdl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1768809900000
+        },
+        "lipids.triglycerides": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1768809900000
+        },
+        "diabetes.hba1c": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1768809900000
+        },
+        "biochemistry.glucose": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1768809900000
+        },
+        "diabetes.insulin": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1768809900000
+        },
+        "biochemistry.creatineKinase": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1768809900000
+        },
+        "biochemistry.alt": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1768809900000
+        },
+        "biochemistry.ast": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1768809900000
+        }
+      }
+    },
+    {
+      "date": "2026-03-18",
+      "markers": {
+        "lipids.ldl": 2.35,
+        "lipids.apoB": 0.82,
+        "lipids.hdl": 1.2,
+        "lipids.triglycerides": 1.36,
+        "diabetes.hba1c": 38,
+        "biochemistry.glucose": 5.2,
+        "diabetes.insulin": 9,
+        "biochemistry.creatineKinase": 2.2,
+        "biochemistry.alt": 0.5,
+        "biochemistry.ast": 0.34,
+        "diabetes.homaIR": 2.08,
+        "lipids.cholesterol": 4.168,
+        "lipids.nonHdl": 2.968,
+        "lipids.cholHdlRatio": 3.473
+      },
+      "context": {
+        "fasting": true,
+        "sampleTime": "08:05"
+      },
+      "markerSources": {
+        "lipids.ldl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1773821100000
+        },
+        "lipids.apoB": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1773821100000
+        },
+        "lipids.hdl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1773821100000
+        },
+        "lipids.triglycerides": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1773821100000
+        },
+        "diabetes.hba1c": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1773821100000
+        },
+        "biochemistry.glucose": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1773821100000
+        },
+        "diabetes.insulin": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1773821100000
+        },
+        "biochemistry.creatineKinase": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1773821100000
+        },
+        "biochemistry.alt": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1773821100000
+        },
+        "biochemistry.ast": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1773821100000
+        }
+      }
+    },
+    {
+      "date": "2026-05-15",
+      "markers": {
+        "lipids.ldl": 2.4,
+        "lipids.apoB": 0.84,
+        "lipids.hdl": 1.2,
+        "lipids.triglycerides": 1.32,
+        "diabetes.hba1c": 38,
+        "biochemistry.glucose": 5.2,
+        "diabetes.insulin": 8.5,
+        "biochemistry.creatineKinase": 2.4,
+        "biochemistry.alt": 0.48,
+        "biochemistry.ast": 0.33,
+        "diabetes.homaIR": 1.964,
+        "lipids.cholesterol": 4.2,
+        "lipids.nonHdl": 3,
+        "lipids.cholHdlRatio": 3.5
+      },
+      "context": {
+        "fasting": true,
+        "sampleTime": "08:05"
+      },
+      "markerSources": {
+        "lipids.ldl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1778832300000
+        },
+        "lipids.apoB": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1778832300000
+        },
+        "lipids.hdl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1778832300000
+        },
+        "lipids.triglycerides": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1778832300000
+        },
+        "diabetes.hba1c": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1778832300000
+        },
+        "biochemistry.glucose": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1778832300000
+        },
+        "diabetes.insulin": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1778832300000
+        },
+        "biochemistry.creatineKinase": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1778832300000
+        },
+        "biochemistry.alt": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1778832300000
+        },
+        "biochemistry.ast": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1778832300000
+        }
+      }
+    },
+    {
+      "date": "2026-07-12",
+      "markers": {
+        "biochemistry.glucose": 5.15,
+        "biochemistry.urea": 5.5,
+        "biochemistry.creatinine": 86,
+        "biochemistry.egfr": 1.55,
+        "biochemistry.uricAcid": 405,
+        "biochemistry.bilirubinTotal": 9.8,
+        "biochemistry.ast": 0.32,
+        "biochemistry.alt": 0.46,
+        "biochemistry.alp": 1.22,
+        "biochemistry.ggt": 0.85,
+        "biochemistry.ldh": 3.12,
+        "biochemistry.creatineKinase": 2,
+        "biochemistry.cystatinC": 0.82,
+        "biochemistry.gfrCystatin": 1.95,
+        "hormones.testosterone": 13.5,
+        "hormones.freeTestosterone": 65.4,
+        "hormones.shbg": 24,
+        "hormones.dheaS": 6.5,
+        "hormones.estradiol": 90.8,
+        "hormones.progesterone": 0.28,
+        "hormones.igf1": 188,
+        "hormones.dht": 1.65,
+        "electrolytes.sodium": 138,
+        "electrolytes.potassium": 4.7,
+        "electrolytes.chloride": 100,
+        "electrolytes.calciumTotal": 2.43,
+        "electrolytes.phosphorus": 1.17,
+        "electrolytes.magnesium": 0.92,
+        "electrolytes.magnesiumRBC": 2.28,
+        "electrolytes.copper": 15.8,
+        "electrolytes.zinc": 11.9,
+        "lipids.cholesterol": 4.161,
+        "lipids.triglycerides": 1.3,
+        "lipids.hdl": 1.22,
+        "lipids.ldl": 2.35,
+        "lipids.nonHdl": 2.941,
+        "lipids.cholHdlRatio": 3.411,
+        "lipids.apoAI": 1.12,
+        "lipids.apoB": 0.82,
+        "iron.iron": 27,
+        "iron.ferritin": 190,
+        "iron.transferrin": 2.7,
+        "iron.transferrinSat": 39.841,
+        "proteins.hsCRP": 1.5,
+        "proteins.totalProtein": 73,
+        "proteins.albumin": 43.5,
+        "proteins.ceruloplasmin": 0.23,
+        "thyroid.tsh": 2.2,
+        "thyroid.ft4": 15.2,
+        "thyroid.ft3": 4.2,
+        "thyroid.t4total": 98,
+        "thyroid.t3total": 1.65,
+        "vitamins.vitaminD": 102,
+        "vitamins.vitaminD3": 105,
+        "vitamins.vitaminA": 2.1,
+        "diabetes.hba1c": 38,
+        "diabetes.homaIR": 1.831,
+        "tumorMarkers.psa": 0.38,
+        "coagulation.homocysteine": 9.2,
+        "hematology.wbc": 6.25,
+        "hematology.rbc": 5.35,
+        "hematology.hemoglobin": 160,
+        "hematology.hematocrit": 47.775,
+        "hematology.mcv": 89.3,
+        "hematology.mch": 29.907,
+        "hematology.mchc": 334.9,
+        "hematology.rdwcv": 13,
+        "hematology.platelets": 212,
+        "hematology.mpv": 11,
+        "hematology.pdw": 14.2,
+        "differential.neutrophils": 3.55,
+        "differential.lymphocytes": 1.95,
+        "differential.monocytes": 0.5,
+        "differential.eosinophils": 0.19,
+        "differential.basophils": 0.06,
+        "differential.neutrophilsPct": 0.568,
+        "differential.lymphocytesPct": 0.312,
+        "differential.monocytesPct": 0.08,
+        "boneMetabolism.osteocalcin": 21,
+        "specialty.glycanAge": 40,
+        "specialty.urinaryIodine": 195,
+        "fattyAcids.palmiticC16": 27.5,
+        "fattyAcids.stearicC18": 12.8,
+        "fattyAcids.oleicC18_1": 23.2,
+        "fattyAcids.linoleicC18_2": 18.5,
+        "fattyAcids.glaC18_3": 0.18,
+        "fattyAcids.arachidonicC20_4": 5.9,
+        "fattyAcids.dglaC20_3": 1.15,
+        "fattyAcids.alaC18_3": 0.85,
+        "fattyAcids.epaC20_5": 3.2,
+        "fattyAcids.dpaC22_5": 1.95,
+        "fattyAcids.dhaC22_6": 4.5,
+        "fattyAcids.omega3Index": 7.8,
+        "fattyAcids.omega6to3Ratio": 2.1,
+        "fattyAcids.membraneFluidity": 5.8,
+        "fattyAcids.mentalResilience": 0.78,
+        "vitamins.vitaminB12": 315,
+        "vitamins.activeB12": 74,
+        "vitamins.folate": 15.5,
+        "vitamins.methylmalonicAcid": 285,
+        "hormones.lh": 3.4,
+        "hormones.fsh": 4.7,
+        "hormones.prolactin": 13.6,
+        "oatMetabolic.lactic": 31,
+        "oatMetabolic.pyruvic": 12.4,
+        "oatMetabolic.succinic": 6.8,
+        "oatMetabolic.fumaric": 0.55,
+        "oatMetabolic.malic": 2.05,
+        "oatMetabolic.oxoglutaric2": 18.5,
+        "oatMetabolic.aconitic": 41,
+        "oatMetabolic.methylglutaconic3": 3.15,
+        "oatAminoFatty.ethylmalonic": 4.5,
+        "oatAminoFatty.methylsuccinic": 1.85,
+        "oatAminoFatty.adipic": 2.7,
+        "oatAminoFatty.suberic": 1.55,
+        "oatAminoFatty.sebacic": 0.62,
+        "oatNutritional.hmg": 2.2,
+        "biostarksAmino.carnitine": 38,
+        "stool.calprotectin": 68,
+        "stool.zonulin": 42,
+        "stool.secretoryIgA": 620,
+        "oatMicrobial.arabinose": 18,
+        "oatMicrobial.hphpa": 75,
+        "oatMicrobial.cresol4": 42,
+        "oatMicrobial.dArabinitol": 31,
+        "diabetes.insulin": 8
+      },
+      "markerSources": {
+        "biochemistry.glucose": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1783843500000
+        },
+        "biochemistry.urea": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "biochemistry.creatinine": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "biochemistry.egfr": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "biochemistry.uricAcid": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "biochemistry.bilirubinTotal": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "biochemistry.ast": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1783843500000
+        },
+        "biochemistry.alt": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1783843500000
+        },
+        "biochemistry.alp": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "biochemistry.ggt": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "biochemistry.ldh": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "biochemistry.creatineKinase": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1783843500000
+        },
+        "biochemistry.cystatinC": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "biochemistry.gfrCystatin": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hormones.testosterone": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hormones.freeTestosterone": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hormones.shbg": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hormones.dheaS": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hormones.estradiol": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hormones.progesterone": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hormones.igf1": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hormones.dht": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "electrolytes.sodium": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "electrolytes.potassium": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "electrolytes.chloride": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "electrolytes.calciumTotal": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "electrolytes.phosphorus": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "electrolytes.magnesium": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "electrolytes.magnesiumRBC": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "electrolytes.copper": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "electrolytes.zinc": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "lipids.cholesterol": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "lipids.triglycerides": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1783843500000
+        },
+        "lipids.hdl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1783843500000
+        },
+        "lipids.ldl": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1783843500000
+        },
+        "lipids.nonHdl": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "lipids.cholHdlRatio": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "lipids.apoAI": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "lipids.apoB": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1783843500000
+        },
+        "iron.iron": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "iron.ferritin": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "iron.transferrin": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "iron.transferrinSat": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "proteins.hsCRP": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "proteins.totalProtein": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "proteins.albumin": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "proteins.ceruloplasmin": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "thyroid.tsh": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "thyroid.ft4": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "thyroid.ft3": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "thyroid.t4total": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "thyroid.t3total": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "vitamins.vitaminD": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "vitamins.vitaminD3": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "vitamins.vitaminA": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "diabetes.hba1c": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1783843500000
+        },
+        "diabetes.homaIR": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "tumorMarkers.psa": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "coagulation.homocysteine": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hematology.wbc": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hematology.rbc": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hematology.hemoglobin": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hematology.hematocrit": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hematology.mcv": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hematology.mch": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hematology.mchc": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hematology.rdwcv": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hematology.platelets": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hematology.mpv": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "hematology.pdw": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "differential.neutrophils": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "differential.lymphocytes": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "differential.monocytes": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "differential.eosinophils": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "differential.basophils": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "differential.neutrophilsPct": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "differential.lymphocytesPct": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "differential.monocytesPct": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "boneMetabolism.osteocalcin": {
+          "file": "Summer 2026 Panel.pdf",
+          "at": 1783857600000
+        },
+        "specialty.glycanAge": {
+          "file": "GlycanAge plasma test.pdf",
+          "at": 1783843200000
+        },
+        "specialty.urinaryIodine": {
+          "file": "Urinary iodine spot test.pdf",
+          "at": 1783843200000
+        },
+        "fattyAcids.palmiticC16": {
+          "file": "2026-Q3 fatty-acid add-on panel.pdf",
+          "at": 1783843200000
+        },
+        "fattyAcids.stearicC18": {
+          "file": "2026-Q3 fatty-acid add-on panel.pdf",
+          "at": 1783843200000
+        },
+        "fattyAcids.oleicC18_1": {
+          "file": "2026-Q3 fatty-acid add-on panel.pdf",
+          "at": 1783843200000
+        },
+        "fattyAcids.linoleicC18_2": {
+          "file": "2026-Q3 fatty-acid add-on panel.pdf",
+          "at": 1783843200000
+        },
+        "fattyAcids.glaC18_3": {
+          "file": "2026-Q3 fatty-acid add-on panel.pdf",
+          "at": 1783843200000
+        },
+        "fattyAcids.arachidonicC20_4": {
+          "file": "2026-Q3 fatty-acid add-on panel.pdf",
+          "at": 1783843200000
+        },
+        "fattyAcids.dglaC20_3": {
+          "file": "2026-Q3 fatty-acid add-on panel.pdf",
+          "at": 1783843200000
+        },
+        "fattyAcids.alaC18_3": {
+          "file": "2026-Q3 fatty-acid add-on panel.pdf",
+          "at": 1783843200000
+        },
+        "fattyAcids.epaC20_5": {
+          "file": "2026-Q3 fatty-acid add-on panel.pdf",
+          "at": 1783843200000
+        },
+        "fattyAcids.dpaC22_5": {
+          "file": "2026-Q3 fatty-acid add-on panel.pdf",
+          "at": 1783843200000
+        },
+        "fattyAcids.dhaC22_6": {
+          "file": "2026-Q3 fatty-acid add-on panel.pdf",
+          "at": 1783843200000
+        },
+        "fattyAcids.omega3Index": {
+          "file": "2026-Q3 fatty-acid add-on panel.pdf",
+          "at": 1783843200000
+        },
+        "fattyAcids.omega6to3Ratio": {
+          "file": "2026-Q3 fatty-acid add-on panel.pdf",
+          "at": 1783843200000
+        },
+        "fattyAcids.membraneFluidity": {
+          "file": "2026-Q3 fatty-acid add-on panel.pdf",
+          "at": 1783843200000
+        },
+        "fattyAcids.mentalResilience": {
+          "file": "2026-Q3 fatty-acid add-on panel.pdf",
+          "at": 1783843200000
+        },
+        "oatMetabolic.lactic": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "oatMetabolic.pyruvic": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "oatMetabolic.succinic": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "oatMetabolic.fumaric": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "oatMetabolic.malic": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "oatMetabolic.oxoglutaric2": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "oatMetabolic.aconitic": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "oatMetabolic.methylglutaconic3": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "oatAminoFatty.ethylmalonic": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "oatAminoFatty.methylsuccinic": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "oatAminoFatty.adipic": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "oatAminoFatty.suberic": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "oatAminoFatty.sebacic": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "oatNutritional.hmg": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "biostarksAmino.carnitine": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "stool.calprotectin": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "stool.zonulin": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "stool.secretoryIgA": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "oatMicrobial.arabinose": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "oatMicrobial.hphpa": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "oatMicrobial.cresol4": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "oatMicrobial.dArabinitol": {
+          "file": "Demo advanced functional panel",
+          "page": 1
+        },
+        "diabetes.insulin": {
+          "file": "Synthetic demo treatment follow-up.pdf",
+          "at": 1783843500000
+        }
+      }
+    }
+  ],
+  "notes": [
+    {
+      "date": "2025-06-01",
+      "text": "Persistent high LDL and ApoB despite earlier diet changes. Family history includes a paternal heart attack at 52. Fasting insulin is elevated; no diabetes diagnosis."
+    },
+    {
+      "date": "2025-07-29",
+      "text": "Repeat lipid panel remains high. Doctor and patient discussed benefits and risks and agreed to start atorvastatin after this baseline."
+    },
+    {
+      "date": "2025-08-08",
+      "text": "Doctor prescribed atorvastatin 20 mg nightly after a shared benefit/risk discussion."
+    },
+    {
+      "date": "2025-09-25",
+      "text": "First follow-up 48 days after starting atorvastatin: LDL 4.40→2.55 mmol/L and ApoB 1.30→0.90 g/L. HbA1c 37→39 mmol/mol; a small concurrent rise with pre-existing metabolic risk, not proof of a drug effect."
+    },
+    {
+      "date": "2025-11-22",
+      "text": "Intermittent bilateral thigh aches after longer cycling sessions. No weakness or dark urine. CK 3.1 µkat/L is within the reporting range. Prescriber reviewed the symptoms; training load and statin association remain possible, with no confirmed drug causality. Prescription continued under supervision."
+    },
+    {
+      "date": "2026-05-15",
+      "text": "Mild aches recur only after harder rides and improve with recovery. The prescription is unchanged; a benefit/tolerability review remains planned."
+    },
+    {
+      "date": "2026-07-12",
+      "text": "Current atorvastatin prescription remains 20 mg nightly. LDL 2.35 mmol/L, ApoB 0.82 g/L, HbA1c 38 mmol/mol and CK 2.0 µkat/L. Lipid benefit remains evident; symptoms and glycemia require context rather than automatic attribution."
+    }
+  ],
+  "supplements": [
+    {
+      "name": "Vitamin D3",
+      "dosage": "4000 IU/day",
+      "startDate": "2025-03-20",
+      "endDate": "",
+      "type": "supplement"
+    },
+    {
+      "name": "Magnesium Glycinate",
+      "dosage": "400 mg before bed",
+      "startDate": "2025-07-25",
+      "endDate": "",
+      "type": "supplement"
+    },
+    {
+      "name": "Omega-3 Fish Oil",
+      "dosage": "2000 mg EPA/DHA",
+      "startDate": "2025-04-01",
+      "endDate": "",
+      "type": "supplement"
+    },
+    {
+      "name": "Creatine Monohydrate",
+      "dosage": "5 g/day",
+      "startDate": "2026-02-05",
+      "endDate": "",
+      "type": "supplement"
+    },
+    {
+      "name": "B-Complex",
+      "dosage": "1 capsule/day",
+      "startDate": "2025-08-10",
+      "endDate": "",
+      "type": "supplement"
+    },
+    {
+      "name": "Zinc Picolinate",
+      "dosage": "30 mg/day",
+      "startDate": "2025-08-01",
+      "endDate": "2025-12-01",
+      "type": "supplement"
+    },
+    {
+      "id": "demo-alex-atorvastatin",
+      "schemaVersion": 2,
+      "name": "Atorvastatin",
+      "genericName": "atorvastatin",
+      "type": "medication",
+      "startDate": "2025-08-08",
+      "endDate": null,
+      "dosage": "20 mg nightly, prescribed by his doctor",
+      "currentDose": {
+        "value": 20,
+        "unit": "mg",
+        "basis": "day",
+        "text": "20 mg/day"
+      },
+      "schedule": {
+        "mode": "daily",
+        "timesPerDay": 1,
+        "details": "21:00; current clinician prescription."
+      },
+      "periods": [
+        {
+          "start": "2025-08-08",
+          "end": null,
+          "dose": {
+            "value": 20,
+            "unit": "mg",
+            "basis": "day",
+            "text": "20 mg/day"
+          }
+        }
+      ],
+      "lifecycle": {
+        "state": "active",
+        "reason": "Ongoing clinician-managed lipid lowering."
+      },
+      "prescriber": "Demo prescribing doctor",
+      "note": "Prescribed for persistently raised LDL/ApoB and premature coronary disease in his father. LDL response is substantial. Intermittent thigh aches after cycling and a small HbA1c rise are under clinician review; causality is unconfirmed and CK remains within range."
+    }
+  ],
+  "diagnoses": {
+    "conditions": [
+      {
+        "name": "Insulin resistance",
+        "severity": "mild",
+        "since": "2025",
+        "status": "controlled"
+      },
+      {
+        "name": "Vitamin D deficiency",
+        "severity": "minor",
+        "since": "2025",
+        "status": "resolved"
+      },
+      {
+        "name": "Primary hyperlipidemia",
+        "since": "2025-07-29",
+        "severity": "moderate",
+        "status": "controlled"
+      }
+    ],
+    "familyHistory": [
+      {
+        "relative": "father",
+        "condition": "Type 2 Diabetes",
+        "onsetAge": 55,
+        "note": "Managed with medication and lifestyle changes."
+      },
+      {
+        "relative": "paternal_grandmother",
+        "condition": "Hypertension",
+        "note": "Diagnosed later in life."
+      },
+      {
+        "relative": "father",
+        "condition": "Premature coronary artery disease",
+        "onsetAge": 52,
+        "note": "Myocardial infarction at 52; separate from his later type 2 diabetes."
+      }
+    ],
+    "flags": {
+      "intenseTrainingRecent": false,
+      "acuteIllnessNearDraw": false
+    },
+    "proceduresNote": "",
+    "note": "Atorvastatin is prescribed for primary prevention after persistent high LDL/ApoB and family-history review. No personal cardiovascular event or diabetes diagnosis. Mild intermittent thigh aches after cycling have no established cause; no weakness or dark urine was reported, and CK is within range. Prescriber follow-up is planned."
+  },
+  "diet": {
+    "type": "mediterranean",
+    "restrictions": [
+      "seed oil-free"
+    ],
+    "pattern": "IF 16:8",
+    "proteinIntake": "1.6–2.2 g/kg/day",
+    "hydration": "2–3 L/day",
+    "alcohol": "1-3 drinks/week",
+    "caffeine": "2-3 servings/day",
+    "caffeineTiming": "afternoon",
+    "recentChanges": [],
+    "breakfast": "",
+    "breakfastTime": "",
+    "lunch": "Grilled chicken or fish with large salad, olive oil, legumes",
+    "lunchTime": "12:00",
+    "dinner": "Steak or salmon with roasted vegetables and sweet potato",
+    "dinnerTime": "19:30",
+    "snacks": "Mixed nuts, Greek yogurt with berries, dark chocolate",
+    "snacksTime": "15:00",
+    "note": "Mediterranean-style meals with reduced refined carbohydrates and adequate protein; changes predate the statin. Diet and training can contribute to trends but do not establish the cause of the post-prescription LDL change.",
+    "bowelFrequency": "1x/day",
+    "stoolConsistency": "smooth",
+    "bloating": "mild",
+    "gas": "mild",
+    "acidReflux": "none",
+    "burping": "none",
+    "nausea": "none",
+    "appetite": "normal",
+    "abdominalPain": "none",
+    "foodSensitivities": [
+      "gluten"
+    ]
+  },
+  "exercise": {
+    "frequency": "5-6x/week",
+    "types": [
+      "strength",
+      "cycling",
+      "walking",
+      "physiotherapy / rehab"
+    ],
+    "intensity": "mixed",
+    "dailyMovement": "sedentary desk job",
+    "duration": "30-60 min",
+    "muscleContext": "muscular",
+    "limitations": [],
+    "note": "Strength training three times weekly, zone 2 cycling and walking. Cycling volume increased around the onset of intermittent thigh aches. Symptoms improve with recovery days; exercise and medication remain alternative explanations under clinician review."
+  },
+  "sleepRest": {
+    "duration": "7-8h",
+    "quality": "fair",
+    "daytimeSleepiness": "sometimes",
+    "apneaStatus": "not suspected",
+    "papUse": "not applicable",
+    "naps": "none",
+    "schedule": "somewhat variable",
+    "roomTemp": "cool (18-20°C / 65-68°F)",
+    "issues": [
+      "trouble falling asleep",
+      "waking at night"
+    ],
+    "environment": [
+      "blackout curtains"
+    ],
+    "practices": [
+      "evening magnesium",
+      "no food 3h before bed"
+    ],
+    "note": "Usually 23:00-06:30. Blue light glasses after sunset. Some difficulty falling asleep on training days. Previously worked rotating shifts (2020-2023) — may have residual circadian disruption."
+  },
+  "lightCircadian": {
+    "amLight": "morning outdoor (after sunrise)",
+    "daytime": "<1h outdoor",
+    "uvExposure": "midday sun when possible",
+    "evening": [
+      "blue blockers after sunset",
+      "f.lux / night shift on devices"
+    ],
+    "screenTime": "8-12h",
+    "techEnv": [
+      "multiple monitors at work",
+      "work from home (all day screens)",
+      "phone in bedroom"
+    ],
+    "cold": "cold shower",
+    "grounding": "barefoot occasionally",
+    "mealTiming": [
+      "skip breakfast",
+      "time-restricted eating"
+    ],
+    "note": "Software developer — heavy screen time. Morning sunlight walk 10-15 min. Works from home most days."
+  },
+  "stress": {
+    "level": "moderate",
+    "duration": "long-term (1+ year)",
+    "trend": "improving",
+    "sources": [
+      "work",
+      "health",
+      "financial"
+    ],
+    "management": [
+      "exercise",
+      "nature",
+      "breathing exercises"
+    ],
+    "note": "Startup pressure with tight deadlines. Concerned about metabolic trajectory after seeing HOMA-IR trends. Exercise is primary stress relief."
+  },
+  "loveLife": {
+    "status": "married",
+    "relationship": "mostly good",
+    "satisfaction": "satisfied",
+    "libido": "normal",
+    "libidoChange": "decreased",
+    "frequency": "weekly",
+    "orgasm": "consistently",
+    "concerns": [
+      "mismatched libido"
+    ],
+    "reproductiveGoals": [],
+    "note": "Married, generally satisfied. Variable libido was reported before statin initiation; it has not been attributed to the prescription."
+  },
+  "environment": {
+    "setting": "suburban",
+    "climate": "temperate",
+    "altitude": "moderate altitude (1,500-2,500 m)",
+    "inhaledExposures": [],
+    "occupationalExposures": [],
+    "water": "reverse osmosis",
+    "waterConcerns": [
+      "fluoridated"
+    ],
+    "emf": [
+      "WiFi router nearby",
+      "smart meter on home",
+      "Bluetooth always on",
+      "smart home devices"
+    ],
+    "emfMitigation": [
+      "wired ethernet",
+      "WiFi off at night"
+    ],
+    "homeLight": "mostly LED lighting",
+    "air": [
+      "HEPA air purifier",
+      "open windows daily",
+      "agricultural area / crop spraying nearby",
+      "wildfire smoke region"
+    ],
+    "toxins": [
+      "non-stick cookware (PFAS)",
+      "plastic containers for food"
+    ],
+    "building": "new construction (<5yr)",
+    "note": "Lives near Boulder at moderate altitude. Air is usually good, with seasonal wildfire smoke and occasional agricultural exposure east of town. Recently switched from non-stick to cast iron cookware."
+  },
+  "interpretiveLens": "Interested in longevity and metabolic health optimization. Follows a metabolic health framework focused on early insulin resistance detection. Family history of T2D. Values functional/optimal ranges over just reference ranges.",
+  "contextNotes": "Data-driven and tracks metrics closely. Wants to understand the relationship between testosterone, insulin sensitivity, training, and recovery. Prefers evidence-based interventions.",
+  "healthGoals": [
+    {
+      "text": "Review LDL/ApoB benefit, muscle symptoms and glycemic trend with the prescribing doctor",
+      "severity": "major"
+    },
+    {
+      "text": "Support testosterone levels naturally through lifestyle",
+      "severity": "mild"
+    },
+    {
+      "text": "Reduce homocysteine below 10 µmol/L",
+      "severity": "minor"
+    },
+    {
+      "text": "Maintain vitamin D between 100-150 nmol/L year-round",
+      "severity": "mild"
+    },
+    {
+      "text": "Maintain improved insulin sensitivity with sustainable diet, activity and recovery",
+      "severity": "mild"
+    }
+  ],
+  "emfAssessment": {
+    "assessments": [
+      {
+        "id": "emf_demo_m_1",
+        "date": "2025-10-15",
+        "label": "Initial assessment",
+        "consultant": "Building Biology consultant",
+        "rooms": [
+          {
+            "name": "Bedroom",
+            "location": "2nd floor, east side",
+            "sleeping": true,
+            "measurements": {
+              "acElectric": {
+                "value": 28,
+                "unit": "V/m",
+                "meter": "Gigahertz NFA1000"
+              },
+              "acMagnetic": {
+                "value": 45,
+                "unit": "nT",
+                "meter": "Gigahertz NFA1000"
+              },
+              "rfMicrowave": {
+                "value": 85,
+                "unit": "µW/m²",
+                "meter": "Safe Living Technologies Safe and Sound Pro II"
+              },
+              "dirtyElectricity": {
+                "value": 180,
+                "unit": "GS",
+                "meter": "Stetzerizer Microsurge Meter"
+              }
+            },
+            "sources": [
+              "ungrounded wiring",
+              "WiFi router",
+              "smart meter"
+            ],
+            "mitigations": [],
+            "note": "High AC electric from ungrounded Romex in walls. WiFi router in adjacent room. Smart meter on exterior wall directly below bedroom."
+          },
+          {
+            "name": "Home Office",
+            "location": "2nd floor, west side",
+            "sleeping": false,
+            "measurements": {
+              "acElectric": {
+                "value": 42,
+                "unit": "V/m",
+                "meter": "Gigahertz NFA1000"
+              },
+              "acMagnetic": {
+                "value": 120,
+                "unit": "nT",
+                "meter": "Gigahertz NFA1000"
+              },
+              "rfMicrowave": {
+                "value": 250,
+                "unit": "µW/m²",
+                "meter": "Safe Living Technologies Safe and Sound Pro II"
+              },
+              "dirtyElectricity": {
+                "value": 320,
+                "unit": "GS",
+                "meter": "Stetzerizer Microsurge Meter"
+              }
+            },
+            "sources": [
+              "multiple monitors at work",
+              "WiFi router",
+              "Bluetooth devices",
+              "LED driver",
+              "dimmer switch"
+            ],
+            "mitigations": [
+              "wired ethernet"
+            ],
+            "note": "Triple monitor setup, WiFi router in same room, LED desk lamp with noisy driver. Already using wired ethernet for desktop."
+          },
+          {
+            "name": "Living Room",
+            "location": "1st floor, open plan",
+            "sleeping": false,
+            "measurements": {
+              "acElectric": {
+                "value": 8,
+                "unit": "V/m",
+                "meter": "Gigahertz NFA1000"
+              },
+              "acMagnetic": {
+                "value": 35,
+                "unit": "nT",
+                "meter": "Gigahertz NFA1000"
+              },
+              "rfMicrowave": {
+                "value": 150,
+                "unit": "µW/m²",
+                "meter": "Safe Living Technologies Safe and Sound Pro II"
+              }
+            },
+            "sources": [
+              "smart TV",
+              "WiFi router"
+            ],
+            "mitigations": [],
+            "note": "Lower electric fields on ground floor. RF elevated from neighbor's WiFi and nearby cell tower."
+          }
+        ],
+        "note": "New construction home (2021). Standard Romex wiring without grounded metal conduit. Smart meter installed by utility. Consultant recommended demand switch for bedroom circuit and relocating WiFi router.",
+        "interpretation": "## Office is the lever\n\n- **Office desk AC electric field** measured high — likely ungrounded desk lamp or PC tower. Drives 8h/day during work.\n  - **Mitigation:** ground the desk circuit, replace ungrounded LED desk lamps with grounded units, route monitor + tower cables behind a metal shield, work with grounded mat/keyboard.\n- **Bedroom WiFi router** at 1.5 m head distance is too close — relocate + hardwire critical devices. Alternative: WiFi timer 7 am–10 pm only.\n- **Living-area dirty electricity** moderate — Stetzer/Greenwave filters on heaviest-load circuits.\n\nLower priority:\n- Bedroom magnetic field: low, no action needed.\n- Cellular signal weak (≈ –100 dBm); phone increases its own output to compensate. Speakerphone + airplane mode at night.",
+        "interpretedAt": 1785141000000
+      },
+      {
+        "id": "emf_demo_m_2",
+        "date": "2026-01-20",
+        "label": "Post-remediation",
+        "consultant": "Building Biology consultant",
+        "rooms": [
+          {
+            "name": "Bedroom",
+            "location": "2nd floor, east side",
+            "sleeping": true,
+            "measurements": {
+              "acElectric": {
+                "value": 0.5,
+                "unit": "V/m",
+                "meter": "Gigahertz NFA1000"
+              },
+              "acMagnetic": {
+                "value": 42,
+                "unit": "nT",
+                "meter": "Gigahertz NFA1000"
+              },
+              "rfMicrowave": {
+                "value": 12,
+                "unit": "µW/m²",
+                "meter": "Safe Living Technologies Safe and Sound Pro II"
+              },
+              "dirtyElectricity": {
+                "value": 35,
+                "unit": "GS",
+                "meter": "Stetzerizer Microsurge Meter"
+              }
+            },
+            "sources": [
+              "smart meter"
+            ],
+            "mitigations": [
+              "demand switch (Netzfreischalter)",
+              "WiFi off at night",
+              "router relocated",
+              "Stetzerizer filters",
+              "phone airplane mode at night"
+            ],
+            "note": "Demand switch installed on bedroom circuit — AC electric now in green range. WiFi router relocated to ground floor. Stetzerizer filters on bedroom outlets. Smart meter RF still detectable but reduced."
+          },
+          {
+            "name": "Home Office",
+            "location": "2nd floor, west side",
+            "sleeping": false,
+            "measurements": {
+              "acElectric": {
+                "value": 15,
+                "unit": "V/m",
+                "meter": "Gigahertz NFA1000"
+              },
+              "acMagnetic": {
+                "value": 85,
+                "unit": "nT",
+                "meter": "Gigahertz NFA1000"
+              },
+              "rfMicrowave": {
+                "value": 45,
+                "unit": "µW/m²",
+                "meter": "Safe Living Technologies Safe and Sound Pro II"
+              },
+              "dirtyElectricity": {
+                "value": 95,
+                "unit": "GS",
+                "meter": "Stetzerizer Microsurge Meter"
+              }
+            },
+            "sources": [
+              "multiple monitors at work",
+              "LED driver"
+            ],
+            "mitigations": [
+              "wired ethernet",
+              "Stetzerizer filters",
+              "shielded cables",
+              "router relocated"
+            ],
+            "note": "Replaced LED desk lamp with incandescent. Shielded monitor cables. Stetzerizer filters on outlet strip. WiFi now downstairs — using wired only in office."
+          },
+          {
+            "name": "Living Room",
+            "location": "1st floor, open plan",
+            "sleeping": false,
+            "measurements": {
+              "acElectric": {
+                "value": 6,
+                "unit": "V/m",
+                "meter": "Gigahertz NFA1000"
+              },
+              "acMagnetic": {
+                "value": 30,
+                "unit": "nT",
+                "meter": "Gigahertz NFA1000"
+              },
+              "rfMicrowave": {
+                "value": 120,
+                "unit": "µW/m²",
+                "meter": "Safe Living Technologies Safe and Sound Pro II"
+              }
+            },
+            "sources": [
+              "WiFi router",
+              "cell tower"
+            ],
+            "mitigations": [
+              "WiFi off at night",
+              "distance from source"
+            ],
+            "note": "WiFi router now in this room (relocated from upstairs). RF from external cell tower unchanged."
+          }
+        ],
+        "note": "Follow-up after remediation. Bedroom dramatically improved — demand switch was the biggest win. Office improved with Stetzerizer filters and cable shielding. Living room RF from cell tower remains — shielding paint option discussed for future."
+      }
+    ]
+  },
+  "customMarkers": {
+    "specialty.glycanAge": {
+      "name": "GlycanAge",
+      "unit": "years",
+      "refMin": null,
+      "refMax": null,
+      "categoryLabel": "Specialty",
+      "icon": "🔖",
+      "group": "Aging biomarkers",
+      "addedAt": 1770539400000
+    },
+    "specialty.urinaryIodine": {
+      "name": "Urinary iodine",
+      "unit": "µg/L",
+      "refMin": 100,
+      "refMax": 200,
+      "categoryLabel": "Specialty",
+      "icon": "🔖",
+      "group": "Trace minerals",
+      "addedAt": 1770539400000
+    }
+  },
+  "biometrics": {
+    "weight": [
+      {
+        "date": "2025-03-15",
+        "value": 88,
+        "unit": "kg",
+        "source": "manual"
+      },
+      {
+        "date": "2025-07-20",
+        "value": 86.5,
+        "unit": "kg",
+        "source": "manual"
+      },
+      {
+        "date": "2025-11-10",
+        "value": 85,
+        "unit": "kg",
+        "source": "manual"
+      },
+      {
+        "date": "2026-07-12",
+        "value": 83.2,
+        "unit": "kg",
+        "source": "manual"
+      }
+    ],
+    "bp": [
+      {
+        "date": "2025-03-15",
+        "sys": 135,
+        "dia": 88,
+        "source": "manual"
+      },
+      {
+        "date": "2025-11-10",
+        "sys": 128,
+        "dia": 82,
+        "source": "manual"
+      },
+      {
+        "date": "2026-07-12",
+        "sys": 125,
+        "dia": 80,
+        "source": "manual"
+      }
+    ],
+    "pulse": [
+      {
+        "date": "2025-03-15",
+        "value": 72,
+        "source": "manual"
+      },
+      {
+        "date": "2025-11-10",
+        "value": 68,
+        "source": "manual"
+      },
+      {
+        "date": "2026-07-12",
+        "value": 65,
+        "source": "manual"
+      }
+    ]
+  },
+  "genetics": {
+    "source": "AncestryDNA",
+    "importDate": "2025-03-10",
+    "coverage": {
+      "found": 35,
+      "total": 42
+    },
+    "effects": {
+      "significant": 2,
+      "moderate": 5,
+      "normal": 28
+    },
+    "apoe": "ε3/ε4",
+    "snps": {
+      "rs429358": {
+        "genotype": "CT",
+        "gene": "APOE",
+        "variant": "ε4"
+      },
+      "rs7412": {
+        "genotype": "CC",
+        "gene": "APOE",
+        "variant": "ε3"
+      },
+      "rs1801133": {
+        "genotype": "AG",
+        "gene": "MTHFR",
+        "variant": "C677T"
+      },
+      "rs1801131": {
+        "genotype": "AC",
+        "gene": "MTHFR",
+        "variant": "A1298C"
+      },
+      "rs1544410": {
+        "genotype": "CT",
+        "gene": "VDR",
+        "variant": "BsmI"
+      },
+      "rs7041": {
+        "genotype": "TT",
+        "gene": "GC",
+        "variant": "VDBP"
+      },
+      "rs1800562": {
+        "genotype": "GG",
+        "gene": "HFE",
+        "variant": "C282Y"
+      }
+    },
+    "mtdna": {
+      "haplogroup": "H",
+      "confidence": 0.7,
+      "coupling": {
+        "level": "mildly_uncoupled",
+        "label": "Mildly uncoupled",
+        "shortLabel": "mildly uncoupled",
+        "climate": "Temperate",
+        "matchedLatBands": [
+          2,
+          3
+        ]
+      },
+      "mutations": [
+        "263G",
+        "750G",
+        "1438G",
+        "4769G",
+        "8860G",
+        "15326G"
+      ],
+      "source": "mtDNA CSV",
+      "importDate": "2025-03-10"
+    }
+  },
+  "changeHistory": [
+    {
+      "field": "diet",
+      "date": "2025-07-20",
+      "snapshot": {
+        "type": "mediterranean",
+        "pattern": "3 meals/day",
+        "restrictions": [
+          "seed oil-free"
+        ],
+        "note": "No formal carbohydrate target yet."
+      },
+      "updatedAt": 1753012800000
+    },
+    {
+      "field": "diet",
+      "date": "2025-11-10",
+      "snapshot": {
+        "type": "mediterranean",
+        "pattern": "IF 16:8",
+        "restrictions": [
+          "seed oil-free"
+        ],
+        "note": "Reduced refined carbohydrates after the November metabolic panel."
+      },
+      "updatedAt": 1762776000000
+    },
+    {
+      "field": "exercise",
+      "date": "2025-11-10",
+      "snapshot": {
+        "frequency": "5-6x/week",
+        "types": [
+          "strength",
+          "cycling",
+          "walking"
+        ],
+        "intensity": "mixed",
+        "duration": "30-60 min",
+        "note": "Added zone 2 cycling three times weekly."
+      },
+      "updatedAt": 1762776000000
+    }
+  ],
+  "markerNotes": {
+    "diabetes.homaIR": "Calculated from matched fasting glucose and insulin at the same draw.",
+    "hormones.testosterone": "Follow-up hormone panels were collected in the morning where possible; interpret alongside sleep and training load.",
+    "lipids.ldl": "Interpret with the documented atorvastatin start and pretreatment values; it is not a lifestyle-only trend.",
+    "diabetes.hba1c": "Small increase after statin initiation; pre-existing insulin resistance and concurrent changes limit causal attribution. No diabetes diagnosis.",
+    "biochemistry.creatineKinase": "Muscle symptoms were reviewed with normal CK; normal CK does not establish or exclude statin-associated myalgia."
+  },
+  "markerValueNotes": {
+    "lipids.ldl:2025-09-25": "First response measurement 48 days after the recorded prescription start.",
+    "biochemistry.creatineKinase:2025-11-22": "Measured during clinician evaluation of intermittent thigh aches. No intense exercise for 36 hours before this draw."
+  },
+  "wearableSummary": {
+    "sources": {
+      "withings": {
+        "connectedSince": "2025-09-08",
+        "lastSyncAt": 1785657600000,
+        "coverageDays": 90
+      }
+    },
+    "metrics": {
+      "weight": {
+        "primarySource": "withings",
+        "latest": 84.2,
+        "latestDate": "2026-07-15",
+        "baseline": 86.8,
+        "baselineP25": 85.4,
+        "baselineP75": 88.1,
+        "rolling": {
+          "d7": 84.3,
+          "d30": 85.7,
+          "d90": 86.8
+        },
+        "trend30d": "declining",
+        "weekly": [
+          88.5,
+          88.2,
+          87.9,
+          87.6,
+          87.3,
+          87,
+          86.6,
+          86,
+          85.3,
+          84.8,
+          84.4,
+          84.2
+        ]
+      },
+      "bp_systolic": {
+        "primarySource": "withings",
+        "latest": 132,
+        "latestDate": "2026-07-15",
+        "baseline": 138,
+        "baselineP25": 134,
+        "baselineP75": 142,
+        "rolling": {
+          "d7": 132,
+          "d30": 135,
+          "d90": 138
+        },
+        "trend30d": "declining",
+        "weekly": [
+          142,
+          141,
+          140,
+          139,
+          140,
+          138,
+          137,
+          136,
+          135,
+          134,
+          133,
+          132
+        ]
+      },
+      "bp_diastolic": {
+        "primarySource": "withings",
+        "latest": 84,
+        "latestDate": "2026-07-15",
+        "baseline": 88,
+        "baselineP25": 86,
+        "baselineP75": 90,
+        "rolling": {
+          "d7": 84,
+          "d30": 86,
+          "d90": 88
+        },
+        "trend30d": "declining",
+        "weekly": [
+          90,
+          90,
+          89,
+          89,
+          88,
+          88,
+          87,
+          87,
+          86,
+          85,
+          84,
+          84
+        ]
+      },
+      "rhr": {
+        "primarySource": "withings",
+        "latest": 62,
+        "latestDate": "2026-07-15",
+        "baseline": 67,
+        "baselineP25": 64,
+        "baselineP75": 70,
+        "rolling": {
+          "d7": 62,
+          "d30": 64,
+          "d90": 67
+        },
+        "trend30d": "declining",
+        "weekly": [
+          70,
+          70,
+          69,
+          68,
+          69,
+          67,
+          66,
+          66,
+          65,
+          64,
+          63,
+          62
+        ]
+      },
+      "body_fat_pct": {
+        "primarySource": "withings",
+        "latest": 21.4,
+        "latestDate": "2026-07-15",
+        "baseline": 24.1,
+        "baselineP25": 22.8,
+        "baselineP75": 25.3,
+        "rolling": {
+          "d7": 21.5,
+          "d30": 22.7,
+          "d90": 24.1
+        },
+        "trend30d": "declining",
+        "weekly": [
+          25.4,
+          25.1,
+          24.8,
+          24.5,
+          24.2,
+          23.9,
+          23.5,
+          23,
+          22.5,
+          22,
+          21.6,
+          21.4
+        ]
+      },
+      "muscle_mass_kg": {
+        "primarySource": "withings",
+        "latest": 35.8,
+        "latestDate": "2026-07-15",
+        "baseline": 34.2,
+        "baselineP25": 33.7,
+        "baselineP75": 34.8,
+        "rolling": {
+          "d7": 35.7,
+          "d30": 35,
+          "d90": 34.2
+        },
+        "trend30d": "rising",
+        "weekly": [
+          33.9,
+          34,
+          34.1,
+          34.2,
+          34.3,
+          34.5,
+          34.7,
+          34.9,
+          35.2,
+          35.4,
+          35.6,
+          35.8
+        ]
+      },
+      "vascular_age": {
+        "primarySource": "withings",
+        "latest": 41,
+        "latestDate": "2026-07-15",
+        "baseline": 44,
+        "baselineP25": 43,
+        "baselineP75": 45,
+        "rolling": {
+          "d7": 41,
+          "d30": 42,
+          "d90": 44
+        },
+        "trend30d": "declining",
+        "weekly": [
+          45,
+          45,
+          44,
+          44,
+          44,
+          43,
+          43,
+          43,
+          42,
+          42,
+          41,
+          41
+        ]
+      },
+      "sleep_score": {
+        "primarySource": "withings",
+        "latest": 78,
+        "latestDate": "2026-07-15",
+        "baseline": 73,
+        "baselineP25": 68,
+        "baselineP75": 79,
+        "rolling": {
+          "d7": 78,
+          "d30": 76,
+          "d90": 73
+        },
+        "trend30d": "rising",
+        "weekly": [
+          70,
+          71,
+          70,
+          72,
+          73,
+          73,
+          74,
+          75,
+          76,
+          77,
+          77,
+          78
+        ]
+      }
+    }
+  },
+  "sunDefaults": {
+    "fitzpatrick": "III",
+    "eyeColor": "brown",
+    "timeOutdoorsMin": 35,
+    "indoorJobLightConditions": "office_led",
+    "photosensitiveMeds": "none",
+    "coords": {
+      "lat": 40.015,
+      "lon": -105.2705,
+      "source": "profile-precise",
+      "label": "Boulder, CO"
+    },
+    "completedAt": 1773131400000,
+    "ottScore": 5,
+    "ottAnswers": {
+      "time_outside": 1,
+      "daylight_room": 2,
+      "screen_evening": 1,
+      "blackout_sleep": 1,
+      "sunlight_morning": 0,
+      "sunset_visible": 0,
+      "midday_outside": 1,
+      "glasses_outdoor": 1,
+      "blue_blocker": 1,
+      "holiday_outside": 0
+    },
+    "aiAnalysis": {
+      "status": "ok",
+      "dot": "green",
+      "tip": "Setup complete — III skin, Boulder, CO, Ott score 5/10",
+      "detail": "Skin type III drives the burn-threshold and vitamin-D yield curves. Boulder (~40°N, about 1,600 m altitude) provides stronger UV exposure than sea level, so session length and burn risk need extra attention around summer noon. Winter UVB remains limited. Ott score 5/10 suggests room for evening light-burden reduction.",
+      "generatedAt": 1773131400000
+    }
+  },
+  "lightDevices": [
+    {
+      "id": "dev_demo_uvb",
+      "brand": "Mitochondriak",
+      "model": "Maxi UVB",
+      "type": "uvb",
+      "peakWavelengths": [
+        295,
+        380,
+        480,
+        630,
+        670,
+        760,
+        810,
+        830,
+        850
+      ],
+      "mwPerCm2At15cm": 65,
+      "recommendedDistanceCm": 60,
+      "lux": 12000,
+      "addedAt": 1773131400000,
+      "modes": [
+        {
+          "id": "full",
+          "label": "Full spectrum",
+          "default": true,
+          "groups": [
+            "uvb",
+            "visible",
+            "nir"
+          ]
+        },
+        {
+          "id": "uv",
+          "label": "UV only",
+          "default": false,
+          "groups": [
+            "uvb"
+          ]
+        },
+        {
+          "id": "nir",
+          "label": "NIR only",
+          "default": false,
+          "groups": [
+            "nir"
+          ]
+        }
+      ],
+      "channelGroups": [
+        {
+          "id": "uvb",
+          "label": "UVB diodes",
+          "peaks": [
+            295,
+            380
+          ]
+        },
+        {
+          "id": "visible",
+          "label": "Visible",
+          "peaks": [
+            480,
+            630,
+            670
+          ]
+        },
+        {
+          "id": "nir",
+          "label": "Near-IR",
+          "peaks": [
+            760,
+            810,
+            830,
+            850
+          ]
+        }
+      ],
+      "notes": "Anchor device — calibrated against dminder app. Use full mode 5×/wk midday."
+    },
+    {
+      "id": "dev_demo_redlight",
+      "brand": "Chroma",
+      "model": "D60 Solar",
+      "type": "combined",
+      "peakWavelengths": [
+        630,
+        670,
+        760,
+        810,
+        830,
+        850
+      ],
+      "mwPerCm2At15cm": 110,
+      "recommendedDistanceCm": 30,
+      "lux": 4500,
+      "addedAt": 1781598600000,
+      "notes": "Bedside — used post-workout for recovery + on workdays as eye-channel anchor."
+    }
+  ],
+  "sunSessions": [
+    {
+      "id": "sun_demo_0d",
+      "startedAt": 1785609000000,
+      "endedAt": 1785610800000,
+      "durationMin": 30,
+      "location": {
+        "lat": 40.015,
+        "lon": -105.2705,
+        "label": "Boulder, CO"
+      },
+      "bodyExposure": {
+        "preset": "arms_chest",
+        "fraction": 0.35,
+        "regions": [
+          "face",
+          "arms-front",
+          "torso-front",
+          "legs-front"
+        ],
+        "sunscreenSPF": null,
+        "glassBetween": false,
+        "rotatedSides": true
+      },
+      "eyeExposure": {
+        "mode": "direct",
+        "lensTint": "clear",
+        "durationSec": 1800
+      },
+      "posture": "standing",
+      "surfaceAlbedo": "grass",
+      "atmosphere": {
+        "uvIndex": 5.8,
+        "cloudCover": 0.1,
+        "ozoneDU": 320,
+        "sunElevationDeg": 56.909829739895216,
+        "airMass": 1.2,
+        "snapshotAt": 1785609000000,
+        "source": "auto",
+        "confidence": 0.85
+      },
+      "doses": {
+        "vitamin_d": 115,
+        "pomc": 46,
+        "no_cv": 1523,
+        "violet_eye": 8100,
+        "circadian": 20100,
+        "nir_solar": 17493,
+        "pbm_red": 0,
+        "pbm_nir": 0
+      },
+      "safety": {
+        "fitzpatrick": "III",
+        "medFraction": 0.3,
+        "psm": "none",
+        "skinTypeIdx": 2
+      },
+      "notes": "",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "Solid 30-min session, well within safe band",
+        "detail": "35% body fraction at UVI 5.8. Vit-D synthesis on track, 30% MED leaves room for one more session today if you want.",
+        "generatedAt": 1785610800000
+      }
+    },
+    {
+      "id": "sun_demo_1d",
+      "startedAt": 1785502800000,
+      "endedAt": 1785503700000,
+      "durationMin": 15,
+      "location": {
+        "lat": 40.015,
+        "lon": -105.2705,
+        "label": "Boulder, CO"
+      },
+      "bodyExposure": {
+        "preset": "face_hands",
+        "fraction": 0.05,
+        "regions": [
+          "face"
+        ],
+        "sunscreenSPF": null,
+        "glassBetween": false,
+        "rotatedSides": false
+      },
+      "eyeExposure": {
+        "mode": "direct",
+        "lensTint": "clear",
+        "durationSec": 900
+      },
+      "posture": "standing",
+      "surfaceAlbedo": "grass",
+      "atmosphere": {
+        "uvIndex": 0.8,
+        "cloudCover": 0.4,
+        "ozoneDU": 320,
+        "sunElevationDeg": 22,
+        "airMass": 2.5,
+        "snapshotAt": 1785502800000,
+        "source": "auto",
+        "confidence": 0.85
+      },
+      "doses": {
+        "vitamin_d": 1,
+        "pomc": 0,
+        "no_cv": 15,
+        "violet_eye": 4050,
+        "circadian": 10050,
+        "nir_solar": 1250,
+        "pbm_red": 0,
+        "pbm_nir": 0
+      },
+      "safety": {
+        "fitzpatrick": "III",
+        "medFraction": 0,
+        "psm": "none",
+        "skinTypeIdx": 2
+      },
+      "notes": "",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "yellow",
+        "tip": "Face-only exposure — circadian + eye good, vit-D minimal",
+        "detail": "~5% of skin exposed. Strong morning circadian + violet-eye signals at the eye, but vit-D synthesis stays low under 10% body fraction. If vit-D is a goal, a single mid-day arms-out session covers more ground than four face-only ones.",
+        "generatedAt": 1785503700000
+      }
+    },
+    {
+      "id": "sun_demo_2d",
+      "startedAt": 1785438000000,
+      "endedAt": 1785440100000,
+      "durationMin": 35,
+      "location": {
+        "lat": 40.015,
+        "lon": -105.2705,
+        "label": "Boulder, CO"
+      },
+      "bodyExposure": {
+        "preset": "full_torso",
+        "fraction": 0.45,
+        "regions": [
+          "face",
+          "arms-front",
+          "arms-back",
+          "torso-front",
+          "torso-back",
+          "legs-front"
+        ],
+        "sunscreenSPF": null,
+        "glassBetween": false,
+        "rotatedSides": true
+      },
+      "eyeExposure": {
+        "mode": "direct",
+        "lensTint": "clear",
+        "durationSec": 2100
+      },
+      "posture": "standing",
+      "surfaceAlbedo": "grass",
+      "atmosphere": {
+        "uvIndex": 6.5,
+        "cloudCover": 0.1,
+        "ozoneDU": 320,
+        "sunElevationDeg": 54.125303932405764,
+        "airMass": 1.2,
+        "snapshotAt": 1785438000000,
+        "source": "auto",
+        "confidence": 0.85
+      },
+      "doses": {
+        "vitamin_d": 178,
+        "pomc": 71,
+        "no_cv": 2559,
+        "violet_eye": 9450,
+        "circadian": 23450,
+        "nir_solar": 26240,
+        "pbm_red": 0,
+        "pbm_nir": 0
+      },
+      "safety": {
+        "fitzpatrick": "III",
+        "medFraction": 0.51,
+        "psm": "none",
+        "skinTypeIdx": 2
+      },
+      "notes": "",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "Solid 35-min session, well within safe band",
+        "detail": "45% body fraction at UVI 6.5. Vit-D synthesis on track, 51% MED leaves room for one more session today if you want.",
+        "generatedAt": 1785440100000
+      }
+    },
+    {
+      "id": "sun_demo_4d",
+      "startedAt": 1785261600000,
+      "endedAt": 1785263100000,
+      "durationMin": 25,
+      "location": {
+        "lat": 40.015,
+        "lon": -105.2705,
+        "label": "Boulder, CO"
+      },
+      "bodyExposure": {
+        "preset": "arms_chest",
+        "fraction": 0.32,
+        "regions": [
+          "face",
+          "arms-front",
+          "torso-front",
+          "legs-front"
+        ],
+        "sunscreenSPF": null,
+        "glassBetween": false,
+        "rotatedSides": false
+      },
+      "eyeExposure": {
+        "mode": "direct",
+        "lensTint": "clear",
+        "durationSec": 1500
+      },
+      "posture": "standing",
+      "surfaceAlbedo": "grass",
+      "atmosphere": {
+        "uvIndex": 6.2,
+        "cloudCover": 0.1,
+        "ozoneDU": 320,
+        "sunElevationDeg": 53.07752530889324,
+        "airMass": 1.2,
+        "snapshotAt": 1785261600000,
+        "source": "auto",
+        "confidence": 0.85
+      },
+      "doses": {
+        "vitamin_d": 110,
+        "pomc": 44,
+        "no_cv": 1240,
+        "violet_eye": 6750,
+        "circadian": 16750,
+        "nir_solar": 13328,
+        "pbm_red": 0,
+        "pbm_nir": 0
+      },
+      "safety": {
+        "fitzpatrick": "III",
+        "medFraction": 0.25,
+        "psm": "none",
+        "skinTypeIdx": 2
+      },
+      "notes": "",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "Solid 25-min session, well within safe band",
+        "detail": "32% body fraction at UVI 6.2. Vit-D synthesis on track, 25% MED leaves room for one more session today if you want.",
+        "generatedAt": 1785263100000
+      }
+    },
+    {
+      "id": "sun_demo_5d",
+      "startedAt": 1785162600000,
+      "endedAt": 1785163680000,
+      "durationMin": 18,
+      "location": {
+        "lat": 40.015,
+        "lon": -105.2705,
+        "label": "Boulder, CO"
+      },
+      "bodyExposure": {
+        "preset": "face_hands",
+        "fraction": 0.05,
+        "regions": [
+          "face"
+        ],
+        "sunscreenSPF": null,
+        "glassBetween": false,
+        "rotatedSides": false
+      },
+      "eyeExposure": {
+        "mode": "direct",
+        "lensTint": "clear",
+        "durationSec": 1080
+      },
+      "posture": "standing",
+      "surfaceAlbedo": "grass",
+      "atmosphere": {
+        "uvIndex": 1.5,
+        "cloudCover": 0.4,
+        "ozoneDU": 320,
+        "sunElevationDeg": 22,
+        "airMass": 2.5,
+        "snapshotAt": 1785162600000,
+        "source": "auto",
+        "confidence": 0.85
+      },
+      "doses": {
+        "vitamin_d": 3,
+        "pomc": 1,
+        "no_cv": 34,
+        "violet_eye": 4860,
+        "circadian": 12060,
+        "nir_solar": 1499,
+        "pbm_red": 0,
+        "pbm_nir": 0
+      },
+      "safety": {
+        "fitzpatrick": "III",
+        "medFraction": 0.01,
+        "psm": "none",
+        "skinTypeIdx": 2
+      },
+      "notes": "",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "yellow",
+        "tip": "Face-only exposure — circadian + eye good, vit-D minimal",
+        "detail": "~5% of skin exposed. Strong morning circadian + violet-eye signals at the eye, but vit-D synthesis stays low under 10% body fraction. If vit-D is a goal, a single mid-day arms-out session covers more ground than four face-only ones.",
+        "generatedAt": 1785163680000
+      }
+    },
+    {
+      "id": "sun_demo_6d",
+      "startedAt": 1785096000000,
+      "endedAt": 1785097320000,
+      "durationMin": 22,
+      "location": {
+        "lat": 40.015,
+        "lon": -105.2705,
+        "label": "Boulder, CO"
+      },
+      "bodyExposure": {
+        "preset": "arms_chest",
+        "fraction": 0.28,
+        "regions": [
+          "face",
+          "arms-front",
+          "torso-front"
+        ],
+        "sunscreenSPF": null,
+        "glassBetween": false,
+        "rotatedSides": false
+      },
+      "eyeExposure": {
+        "mode": "direct",
+        "lensTint": "clear",
+        "durationSec": 1320
+      },
+      "posture": "standing",
+      "surfaceAlbedo": "grass",
+      "atmosphere": {
+        "uvIndex": 6,
+        "cloudCover": 0.1,
+        "ozoneDU": 320,
+        "sunElevationDeg": 53.258727436173096,
+        "airMass": 1.2,
+        "snapshotAt": 1785096000000,
+        "source": "auto",
+        "confidence": 0.85
+      },
+      "doses": {
+        "vitamin_d": 92,
+        "pomc": 37,
+        "no_cv": 924,
+        "violet_eye": 5940,
+        "circadian": 14740,
+        "nir_solar": 10263,
+        "pbm_red": 0,
+        "pbm_nir": 0
+      },
+      "safety": {
+        "fitzpatrick": "III",
+        "medFraction": 0.18,
+        "psm": "none",
+        "skinTypeIdx": 2
+      },
+      "notes": "",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "Solid 22-min session, well within safe band",
+        "detail": "28% body fraction at UVI 6.0. Vit-D synthesis on track, 18% MED leaves room for one more session today if you want.",
+        "generatedAt": 1785097320000
+      }
+    },
+    {
+      "id": "sun_demo_11d",
+      "startedAt": 1784653200000,
+      "endedAt": 1784654400000,
+      "durationMin": 20,
+      "location": {
+        "lat": 40.015,
+        "lon": -105.2705,
+        "label": "Boulder, CO"
+      },
+      "bodyExposure": {
+        "preset": "arms_chest",
+        "fraction": 0.18,
+        "regions": [
+          "face",
+          "arms-front",
+          "torso-front"
+        ],
+        "sunscreenSPF": null,
+        "glassBetween": false,
+        "rotatedSides": false
+      },
+      "eyeExposure": {
+        "mode": "direct",
+        "lensTint": "clear",
+        "durationSec": 1200
+      },
+      "posture": "standing",
+      "surfaceAlbedo": "grass",
+      "atmosphere": {
+        "uvIndex": 5.4,
+        "cloudCover": 0.1,
+        "ozoneDU": 320,
+        "sunElevationDeg": 52.795756581307394,
+        "airMass": 1.2,
+        "snapshotAt": 1784653200000,
+        "source": "auto",
+        "confidence": 0.85
+      },
+      "doses": {
+        "vitamin_d": 62,
+        "pomc": 25,
+        "no_cv": 486,
+        "violet_eye": 5400,
+        "circadian": 13400,
+        "nir_solar": 5998,
+        "pbm_red": 0,
+        "pbm_nir": 0
+      },
+      "safety": {
+        "fitzpatrick": "III",
+        "medFraction": 0.1,
+        "psm": "none",
+        "skinTypeIdx": 2
+      },
+      "notes": "",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "Solid 20-min session, well within safe band",
+        "detail": "18% body fraction at UVI 5.4. Vit-D synthesis on track, 10% MED leaves room for one more session today if you want.",
+        "generatedAt": 1784654400000
+      }
+    }
+  ],
+  "deviceSessions": [
+    {
+      "id": "devsess_demo_0d",
+      "deviceId": "dev_demo_redlight",
+      "startedAt": 1785558600000,
+      "endedAt": 1785559320000,
+      "durationMin": 12,
+      "distanceCm": 25,
+      "bodyArea": "face",
+      "bodyAreas": [
+        "face",
+        "thyroid-throat"
+      ],
+      "eyesProtected": false,
+      "mode": null,
+      "doses": {
+        "pbm_red": 6500,
+        "pbm_nir": 8200,
+        "circadian": 1100
+      },
+      "notes": "",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "12-min session at recommended distance, eyes uncovered (OK at this wavelength)",
+        "detail": "Distance 25cm sits in the device's optimal band. Doses tracked: pbm_red=6500, pbm_nir=8200, circadian=1100.",
+        "generatedAt": 1785559320000
+      }
+    },
+    {
+      "id": "devsess_demo_2d",
+      "deviceId": "dev_demo_uvb",
+      "startedAt": 1785385800000,
+      "endedAt": 1785386160000,
+      "durationMin": 6,
+      "distanceCm": 60,
+      "bodyArea": "torso-front",
+      "bodyAreas": [
+        "torso-front",
+        "arms-front"
+      ],
+      "eyesProtected": true,
+      "mode": "full",
+      "doses": {
+        "vitamin_d": 105,
+        "nir_solar": 600,
+        "pbm_red": 1500,
+        "pbm_nir": 2000
+      },
+      "notes": "",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "6-min session at recommended distance, eyes protected",
+        "detail": "Distance 60cm sits in the device's optimal band. Doses tracked: vitamin_d=105, nir_solar=600, pbm_red=1500, pbm_nir=2000.",
+        "generatedAt": 1785386160000
+      }
+    },
+    {
+      "id": "devsess_demo_4d",
+      "deviceId": "dev_demo_redlight",
+      "startedAt": 1785213000000,
+      "endedAt": 1785213900000,
+      "durationMin": 15,
+      "distanceCm": 25,
+      "bodyArea": "torso-back",
+      "bodyAreas": [
+        "torso-back",
+        "glutes"
+      ],
+      "eyesProtected": false,
+      "mode": null,
+      "doses": {
+        "pbm_red": 8200,
+        "pbm_nir": 10500
+      },
+      "notes": "",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "15-min session at recommended distance, eyes uncovered (OK at this wavelength)",
+        "detail": "Distance 25cm sits in the device's optimal band. Doses tracked: pbm_red=8200, pbm_nir=10500.",
+        "generatedAt": 1785213900000
+      }
+    },
+    {
+      "id": "devsess_demo_5d",
+      "deviceId": "dev_demo_uvb",
+      "startedAt": 1785126600000,
+      "endedAt": 1785127020000,
+      "durationMin": 7,
+      "distanceCm": 60,
+      "bodyArea": "torso-front",
+      "bodyAreas": [
+        "torso-front",
+        "arms-front"
+      ],
+      "eyesProtected": true,
+      "mode": "full",
+      "doses": {
+        "vitamin_d": 125,
+        "nir_solar": 700,
+        "pbm_red": 1800,
+        "pbm_nir": 2300
+      },
+      "notes": "",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "7-min session at recommended distance, eyes protected",
+        "detail": "Distance 60cm sits in the device's optimal band. Doses tracked: vitamin_d=125, nir_solar=700, pbm_red=1800, pbm_nir=2300.",
+        "generatedAt": 1785127020000
+      }
+    },
+    {
+      "id": "devsess_demo_8d",
+      "deviceId": "dev_demo_redlight",
+      "startedAt": 1784867400000,
+      "endedAt": 1784868000000,
+      "durationMin": 10,
+      "distanceCm": 25,
+      "bodyArea": "face",
+      "bodyAreas": [
+        "face"
+      ],
+      "eyesProtected": false,
+      "mode": null,
+      "doses": {
+        "pbm_red": 5200,
+        "pbm_nir": 6800,
+        "circadian": 900
+      },
+      "notes": "",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "10-min session at recommended distance, eyes uncovered (OK at this wavelength)",
+        "detail": "Distance 25cm sits in the device's optimal band. Doses tracked: pbm_red=5200, pbm_nir=6800, circadian=900.",
+        "generatedAt": 1784868000000
+      }
+    },
+    {
+      "id": "devsess_demo_11d",
+      "deviceId": "dev_demo_uvb",
+      "startedAt": 1784608200000,
+      "endedAt": 1784608500000,
+      "durationMin": 5,
+      "distanceCm": 60,
+      "bodyArea": "torso-front",
+      "bodyAreas": [
+        "torso-front"
+      ],
+      "eyesProtected": true,
+      "mode": "full",
+      "doses": {
+        "vitamin_d": 88,
+        "nir_solar": 500,
+        "pbm_red": 1200,
+        "pbm_nir": 1700
+      },
+      "notes": "",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "5-min session at recommended distance, eyes protected",
+        "detail": "Distance 60cm sits in the device's optimal band. Doses tracked: vitamin_d=88, nir_solar=500, pbm_red=1200, pbm_nir=1700.",
+        "generatedAt": 1784608500000
+      }
+    }
+  ],
+  "lightEnvironment": {
+    "rooms": [
+      {
+        "id": "room_demo_bedroom",
+        "name": "Bedroom",
+        "primarySource": "led_warm",
+        "cct": 2700,
+        "flickerScore": 1,
+        "hoursOccupiedPerDay": 9,
+        "eveningHoursAfterSunset": "1-3hr",
+        "eveningUseAfterSunset": true,
+        "notes": "Switched to amber bulbs for evening + blackout curtains installed in July.",
+        "updatedAt": 1783845000000,
+        "aiAnalysis": {
+          "status": "ok",
+          "dot": "green",
+          "tip": "Warm bedroom light + evening use — good evening config",
+          "detail": "2700K amber bulbs + 1-3hr of post-sunset use. Melanopic load stays low, sleep onset uninterrupted.",
+          "generatedAt": 1783845000000
+        }
+      },
+      {
+        "id": "room_demo_office",
+        "name": "Office",
+        "primarySource": "led_cool",
+        "cct": 5000,
+        "flickerScore": 2,
+        "hoursOccupiedPerDay": 7,
+        "eveningHoursAfterSunset": "<1hr",
+        "eveningUseAfterSunset": false,
+        "notes": "Window-side desk; natural daylight 9am–4pm. Overhead LED only on cloudy days.",
+        "updatedAt": 1782289800000,
+        "aiAnalysis": {
+          "status": "ok",
+          "dot": "green",
+          "tip": "Cool-white workspace, daytime-only — appropriate for office",
+          "detail": "5000K + 7h/day during productive hours feeds the daytime alertness signal. Window-adjacent is even better — natural light dominates 9am-4pm.",
+          "generatedAt": 1782289800000
+        }
+      },
+      {
+        "id": "room_demo_kitchen",
+        "name": "Kitchen",
+        "primarySource": "mixed",
+        "cct": 3500,
+        "flickerScore": 0,
+        "hoursOccupiedPerDay": 3,
+        "eveningHoursAfterSunset": "1-3hr",
+        "eveningUseAfterSunset": true,
+        "notes": "",
+        "updatedAt": 1781253000000,
+        "aiAnalysis": {
+          "status": "ok",
+          "dot": "gray",
+          "tip": "3 h/day — light-burden moderate",
+          "detail": "Mixed/unknown lighting in a low-occupancy room is a low-impact lever. Focus on bedroom + workspace first.",
+          "generatedAt": 1781253000000
+        }
+      }
+    ],
+    "screens": [
+      {
+        "id": "scr_demo_laptop",
+        "device": "laptop",
+        "roomId": "room_demo_office",
+        "hoursPerDay": "6+hr",
+        "eveningUseAfterSunset": "<1hr",
+        "blueBlockerEnabled": true,
+        "flickerScore": 1,
+        "updatedAt": 1781685000000,
+        "aiAnalysis": {
+          "status": "ok",
+          "dot": "green",
+          "tip": "Blue blocker + minimal evening use — well managed",
+          "detail": "laptop with active blue-light filter + <1hr after sunset. This is the ideal screen profile.",
+          "generatedAt": 1781685000000
+        }
+      },
+      {
+        "id": "scr_demo_phone",
+        "device": "phone",
+        "roomId": "room_demo_bedroom",
+        "hoursPerDay": "3-6hr",
+        "eveningUseAfterSunset": "1-3hr",
+        "blueBlockerEnabled": false,
+        "flickerScore": 1,
+        "updatedAt": 1781685000000,
+        "aiAnalysis": {
+          "status": "ok",
+          "dot": "yellow",
+          "tip": "Unblocked phone + 1-3hr after sunset",
+          "detail": "Phone/tablet display peaks at ~440nm — same wavelength your circadian system reads as \"morning sun\". A schedule-based blue-blocker (Night Shift / f.lux) cuts the melatonin-suppression effect ~40% without changing your usage habits.",
+          "generatedAt": 1781685000000
+        }
+      }
+    ],
+    "burdenAI": {
+      "status": "ok",
+      "dot": "yellow",
+      "tip": "Indoor light load is moderate — bedroom evening use is the main lever.",
+      "detail": "Daytime exposure is good (window-side office, kitchen mixed). Evening bedroom is the weak spot: 1–3hr screen + warm-LED is ok for sleep but 1+ unblocked hr of phone reduces melatonin onset by ~30 min on average. Consider blue-blockers on phone after 9pm OR cutting evening phone use to <1hr.",
+      "generatedAt": 1785227400000
+    }
+  },
+  "lightAudits": [
+    {
+      "id": "la_demo_before",
+      "date": "2026-06-12",
+      "label": "Baseline — pre-bedroom upgrade",
+      "notes": "Before swapping bedroom bulbs to amber + installing blackout curtains.",
+      "rooms": [
+        {
+          "id": "room_demo_bedroom",
+          "name": "Bedroom",
+          "primarySource": "led_cool",
+          "cct": 4000,
+          "flickerScore": 2,
+          "hoursOccupiedPerDay": 9,
+          "eveningHoursAfterSunset": "1-3hr",
+          "eveningUseAfterSunset": true,
+          "notes": "Cool-white overhead LED",
+          "updatedAt": 1781251200000
+        },
+        {
+          "id": "room_demo_office",
+          "name": "Office",
+          "primarySource": "led_cool",
+          "cct": 5000,
+          "flickerScore": 2,
+          "hoursOccupiedPerDay": 7,
+          "eveningHoursAfterSunset": "<1hr",
+          "eveningUseAfterSunset": false,
+          "notes": "Window-side desk; natural daylight 9am–4pm. Overhead LED only on cloudy days.",
+          "updatedAt": 1782289800000
+        },
+        {
+          "id": "room_demo_kitchen",
+          "name": "Kitchen",
+          "primarySource": "mixed",
+          "cct": 3500,
+          "flickerScore": 0,
+          "hoursOccupiedPerDay": 3,
+          "eveningHoursAfterSunset": "1-3hr",
+          "eveningUseAfterSunset": true,
+          "notes": "",
+          "updatedAt": 1781253000000
+        }
+      ],
+      "screens": [
+        {
+          "id": "scr_demo_laptop",
+          "device": "laptop",
+          "roomId": "room_demo_office",
+          "hoursPerDay": "6+hr",
+          "eveningUseAfterSunset": "<1hr",
+          "blueBlockerEnabled": true,
+          "flickerScore": 1,
+          "updatedAt": 1781685000000
+        },
+        {
+          "id": "scr_demo_phone",
+          "device": "phone",
+          "roomId": "room_demo_bedroom",
+          "hoursPerDay": "3-6hr",
+          "eveningUseAfterSunset": "1-3hr",
+          "blueBlockerEnabled": false,
+          "flickerScore": 1,
+          "updatedAt": 1781685000000
+        }
+      ],
+      "measurements": [],
+      "createdAt": 1781251200000,
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "red",
+        "tip": "Cool-white bedroom overhead is the main melatonin suppressor.",
+        "detail": "4000K bedroom lighting at evening use breaks the sleep-onset signal. Pair this with 1–3hr unblocked phone time and you get measurable phase delay. Highest-leverage fix is bulb swap to <2700K + blackout for the sleep window.",
+        "generatedAt": 1781253000000
+      }
+    },
+    {
+      "id": "la_demo_after",
+      "date": "2026-07-18",
+      "label": "After — amber bulbs + blackout",
+      "notes": "Swapped bedroom to 2700K amber + blackout curtains for sleep window.",
+      "rooms": [
+        {
+          "id": "room_demo_bedroom",
+          "name": "Bedroom",
+          "primarySource": "led_warm",
+          "cct": 2700,
+          "flickerScore": 1,
+          "hoursOccupiedPerDay": 9,
+          "eveningHoursAfterSunset": "1-3hr",
+          "eveningUseAfterSunset": true,
+          "notes": "Switched to amber bulbs for evening + blackout curtains installed in July.",
+          "updatedAt": 1783845000000
+        },
+        {
+          "id": "room_demo_office",
+          "name": "Office",
+          "primarySource": "led_cool",
+          "cct": 5000,
+          "flickerScore": 2,
+          "hoursOccupiedPerDay": 7,
+          "eveningHoursAfterSunset": "<1hr",
+          "eveningUseAfterSunset": false,
+          "notes": "Window-side desk; natural daylight 9am–4pm. Overhead LED only on cloudy days.",
+          "updatedAt": 1782289800000
+        },
+        {
+          "id": "room_demo_kitchen",
+          "name": "Kitchen",
+          "primarySource": "mixed",
+          "cct": 3500,
+          "flickerScore": 0,
+          "hoursOccupiedPerDay": 3,
+          "eveningHoursAfterSunset": "1-3hr",
+          "eveningUseAfterSunset": true,
+          "notes": "",
+          "updatedAt": 1781253000000
+        }
+      ],
+      "screens": [
+        {
+          "id": "scr_demo_laptop",
+          "device": "laptop",
+          "roomId": "room_demo_office",
+          "hoursPerDay": "6+hr",
+          "eveningUseAfterSunset": "<1hr",
+          "blueBlockerEnabled": true,
+          "flickerScore": 1,
+          "updatedAt": 1781685000000
+        },
+        {
+          "id": "scr_demo_phone",
+          "device": "phone",
+          "roomId": "room_demo_bedroom",
+          "hoursPerDay": "3-6hr",
+          "eveningUseAfterSunset": "1-3hr",
+          "blueBlockerEnabled": false,
+          "flickerScore": 1,
+          "updatedAt": 1781685000000
+        }
+      ],
+      "measurements": [],
+      "createdAt": 1784361600000,
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "Bedroom melatonin signal restored. Evening phone is now the next lever.",
+        "detail": "Amber bedroom lighting + blackout brings the bedroom into the green band for melanopic-EDI. Remaining lever is evening phone use (1–3hr unblocked) — adding a screen-level blue-block schedule would close the loop.",
+        "generatedAt": 1784363400000
+      }
+    }
+  ],
+  "lightMeasurements": [
+    {
+      "id": "m_lux_1",
+      "tool": "lux",
+      "value": 320,
+      "roomId": "room_demo_office",
+      "capturedAt": 1783153800000,
+      "extra": {
+        "device": "phone-camera"
+      },
+      "notes": "Daytime overhead LED, no daylight",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "yellow",
+        "tip": "320 lux — daytime-low for an office",
+        "detail": "Reasonable but below the 500-lux office baseline. Adding window-side time or a daytime-bright lamp would help alertness.",
+        "generatedAt": 1783153800000
+      }
+    },
+    {
+      "id": "m_lux_2",
+      "tool": "lux",
+      "value": 18000,
+      "roomId": "room_demo_office",
+      "capturedAt": 1783413000000,
+      "extra": {
+        "device": "phone-camera"
+      },
+      "notes": "Window-adjacent at 11am, sunny",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "18000 lux — strong daytime signal",
+        "detail": "Plenty of light for the circadian pathway during productive hours.",
+        "generatedAt": 1783413000000
+      }
+    },
+    {
+      "id": "m_lux_3",
+      "tool": "lux",
+      "value": 6,
+      "roomId": "room_demo_bedroom",
+      "capturedAt": 1783845000000,
+      "extra": {
+        "device": "phone-camera",
+        "label": "Light-tight"
+      },
+      "notes": "Sleep darkness — post-blackout install",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "6 lux — sleep-spec dark",
+        "detail": "Below 50 lux is the ICNIRP-friendly sleep range. Melatonin uninhibited.",
+        "generatedAt": 1783845000000
+      }
+    },
+    {
+      "id": "m_cct_1",
+      "tool": "cct",
+      "value": 2700,
+      "roomId": "room_demo_bedroom",
+      "capturedAt": 1784017800000,
+      "extra": {
+        "device": "phone-camera"
+      },
+      "notes": "New amber bulb measured",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "2700K — warm, evening-appropriate",
+        "detail": "Below 3000K means low blue content. Good for sleep prep.",
+        "generatedAt": 1784017800000
+      }
+    },
+    {
+      "id": "m_cct_2",
+      "tool": "cct",
+      "value": 4900,
+      "roomId": "room_demo_office",
+      "capturedAt": 1784190600000,
+      "extra": {
+        "device": "phone-camera"
+      },
+      "notes": "Office overhead LED",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "yellow",
+        "tip": "4900K — neutral, room-by-room call",
+        "detail": "Mid-CCT works for daytime task lighting; in evening rooms it accelerates melatonin suppression.",
+        "generatedAt": 1784190600000
+      }
+    },
+    {
+      "id": "m_flick_1",
+      "tool": "flicker",
+      "value": 1,
+      "roomId": "room_demo_office",
+      "capturedAt": 1784277000000,
+      "extra": {
+        "strobeHz": 240,
+        "label": "Mild"
+      },
+      "notes": "Detectable at 240 Hz, low severity",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "Flicker score 1 — mild",
+        "detail": "Detected at 240 Hz. Below 200 Hz is correlated with eye strain + headache susceptibility in flicker-sensitive subjects (Wilkins 2018).",
+        "generatedAt": 1784277000000
+      }
+    },
+    {
+      "id": "m_spec_1",
+      "tool": "spectrum",
+      "value": "warm-incandescent",
+      "roomId": "room_demo_bedroom",
+      "capturedAt": 1784449800000,
+      "extra": {
+        "label": "Warm — incandescent-like"
+      },
+      "notes": "",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "Warm — incandescent-like",
+        "detail": "Warm-spectrum lighting in evening rooms minimizes melanopic load.",
+        "generatedAt": 1784449800000
+      }
+    },
+    {
+      "id": "m_dark_1",
+      "tool": "darkness",
+      "value": 0.2,
+      "roomId": "room_demo_bedroom",
+      "capturedAt": 1784536200000,
+      "extra": {
+        "label": "Sleep-spec ✓",
+        "mean": 0.2,
+        "max": 1.4
+      },
+      "notes": "Mean 0.2 lux post-blackout, brief 1.4 peak from streetlight",
+      "aiAnalysis": {
+        "status": "ok",
+        "dot": "green",
+        "tip": "Sleep-spec ✓ mean 0.2 lux at the pillow",
+        "detail": "Sleep darkness goal is <1 lux mean. Brief streetlight peaks (max 1.4 lux) are tolerable; constant exposure isn't.",
+        "generatedAt": 1784536200000
+      }
+    }
+  ],
+  "sunCorrelations": {
+    "computedAt": 1785313800000,
+    "weeksAnalyzed": 12,
+    "weeks": 12,
+    "pairs": []
+  },
+  "lightDailyVerdicts": {
+    "2026-08-01": {
+      "status": "ok",
+      "dot": "green",
+      "tip": "Solid coverage across vitamin D + circadian channels; no overdose.",
+      "detail": "2026-08-01: Sun + device sessions delivered targeted UVB without burn risk; eye-channel violet within target. Maintain.",
+      "generatedAt": 1785573000000
+    },
+    "2026-07-31": {
+      "status": "ok",
+      "dot": "yellow",
+      "tip": "Vit-D channel light, but circadian + NIR were good. Add 10 min midday tomorrow.",
+      "detail": "2026-07-31: Vit-D total ~2000 IU, below 4k weekly pace. Circadian + NIR on target. One more 15-min midday session tomorrow closes the gap.",
+      "generatedAt": 1785486600000
+    },
+    "2026-07-30": {
+      "status": "ok",
+      "dot": "green",
+      "tip": "Solid coverage across vitamin D + circadian channels; no overdose.",
+      "detail": "2026-07-30: Sun + device sessions delivered targeted UVB without burn risk; eye-channel violet within target. Maintain.",
+      "generatedAt": 1785400200000
+    },
+    "2026-07-28": {
+      "status": "ok",
+      "dot": "green",
+      "tip": "Solid coverage across vitamin D + circadian channels; no overdose.",
+      "detail": "2026-07-28: Sun + device sessions delivered targeted UVB without burn risk; eye-channel violet within target. Maintain.",
+      "generatedAt": 1785313800000
+    }
+  },
+  "lifelightProfile": {
+    "chronotype": "moderate-morning",
+    "sleepWindow": {
+      "start": "23:00",
+      "end": "07:00"
+    },
+    "morningSunCommit": "15min outdoor face within 30min of waking",
+    "updatedAt": 1782981000000
+  },
+  "manualValues": {
+    "weight:manual:2026-08-01": {
+      "value": 83.7,
+      "unit": "kg",
+      "date": "2026-08-01",
+      "source": "manual",
+      "tag": "morning"
+    },
+    "weight:manual:2026-07-25": {
+      "value": 83.9,
+      "unit": "kg",
+      "date": "2026-07-25",
+      "source": "manual",
+      "tag": "morning"
+    },
+    "weight:manual:2026-07-18": {
+      "value": 84.1,
+      "unit": "kg",
+      "date": "2026-07-18",
+      "source": "manual",
+      "tag": "morning"
+    },
+    "weight:manual:2026-07-11": {
+      "value": 84.4,
+      "unit": "kg",
+      "date": "2026-07-11",
+      "source": "manual",
+      "tag": "morning"
+    },
+    "weight:manual:2026-07-04": {
+      "value": 84.8,
+      "unit": "kg",
+      "date": "2026-07-04",
+      "source": "manual",
+      "tag": "morning"
+    },
+    "weight:manual:2026-06-27": {
+      "value": 85.1,
+      "unit": "kg",
+      "date": "2026-06-27",
+      "source": "manual",
+      "tag": "morning"
+    },
+    "weight:manual:2026-06-20": {
+      "value": 85.5,
+      "unit": "kg",
+      "date": "2026-06-20",
+      "source": "manual",
+      "tag": "morning"
+    },
+    "weight:manual:2026-06-13": {
+      "value": 85.8,
+      "unit": "kg",
+      "date": "2026-06-13",
+      "source": "manual",
+      "tag": "morning"
+    },
+    "pulse:manual:2026-06-27": {
+      "value": 62,
+      "unit": "bpm",
+      "date": "2026-06-27",
+      "source": "manual",
+      "tag": "morning"
+    },
+    "pulse:manual:2026-07-11": {
+      "value": 60,
+      "unit": "bpm",
+      "date": "2026-07-11",
+      "source": "manual",
+      "tag": "morning"
+    },
+    "pulse:manual:2026-07-22": {
+      "value": 58,
+      "unit": "bpm",
+      "date": "2026-07-22",
+      "source": "manual",
+      "tag": "morning"
+    },
+    "pulse:manual:2026-07-29": {
+      "value": 57,
+      "unit": "bpm",
+      "date": "2026-07-29",
+      "source": "manual",
+      "tag": "morning"
+    },
+    "bp:manual:2026-06-20": {
+      "value": {
+        "sys": 134,
+        "dia": 86
+      },
+      "unit": "mmHg",
+      "date": "2026-06-20",
+      "source": "manual",
+      "tag": "morning"
+    },
+    "bp:manual:2026-07-04": {
+      "value": {
+        "sys": 132,
+        "dia": 84
+      },
+      "unit": "mmHg",
+      "date": "2026-07-04",
+      "source": "manual",
+      "tag": "morning"
+    },
+    "bp:manual:2026-07-18": {
+      "value": {
+        "sys": 130,
+        "dia": 82
+      },
+      "unit": "mmHg",
+      "date": "2026-07-18",
+      "source": "manual",
+      "tag": "morning"
+    },
+    "bp:manual:2026-07-28": {
+      "value": {
+        "sys": 128,
+        "dia": 81
+      },
+      "unit": "mmHg",
+      "date": "2026-07-28",
+      "source": "manual",
+      "tag": "morning"
+    }
+  },
+  "refOverrides": {
+    "iron.ferritin": {
+      "low": 50,
+      "high": 150,
+      "source": "functional medicine target — Wright/Cohen"
+    },
+    "vitamins.vitaminD": {
+      "low": 50,
+      "high": 80,
+      "source": "GrassrootsHealth optimal window"
+    }
+  },
+  "categoryLabels": {
+    "vitamins": "Vitamins & Minerals"
+  },
+  "categoryIcons": {
+    "vitamins": "☀️"
+  },
+  "markerLabels": {
+    "iron.ferritin": "Ferritin (functional)"
+  },
+  "wearableCardOrder": [
+    "weight",
+    "pulse",
+    "bp",
+    "sleep",
+    "hrv",
+    "activity"
+  ],
+  "demoUpgradedAt": "2026-08-07-v14",
+  "channelMixAI": {
+    "status": "ok",
+    "dot": "green",
+    "tip": "Consistent Boulder midday sun plus regular red/NIR sessions",
+    "detail": "The recent week combines several outdoor midday sessions with regular red and near-infrared device use. At Boulder altitude, UV exposure can build quickly even when air temperatures feel mild; the logged session lengths remain below the saved burn threshold. Morning outdoor-light consistency is the clearest remaining opportunity.",
+    "generatedAt": 1785400200000
+  },
+  "focusCard": {
+    "text": "LDL decreased from 4.40 to 2.35 mmol/L and ApoB from 1.30 to 0.82 g/L after the atorvastatin prescription, alongside continued lifestyle work. HbA1c is 38 mmol/mol after a small earlier rise. Intermittent post-cycling aches have been reviewed with normal CK; exercise and medication remain possible contributors. The prescribing doctor is following benefit and tolerability."
+  },
+  "contextHealth": {
+    "dots": {
+      "healthGoals": "green",
+      "diagnoses": "yellow",
+      "diet": "green",
+      "exercise": "green",
+      "sleepRest": "yellow",
+      "lightCircadian": "yellow",
+      "stress": "yellow",
+      "loveLife": "yellow",
+      "environment": "yellow"
+    },
+    "summaries": {
+      "healthGoals": "Lipid benefit, tolerability, insulin sensitivity and recovery follow-up",
+      "diagnoses": "Treated hyperlipidemia; metabolic risk improving; muscle symptoms under review",
+      "diet": "Mediterranean + IF 16:8 fits IR-reversal goal",
+      "exercise": "Strength, zone 2 cycling, walking, and back-focused rehab",
+      "sleepRest": "Onset + middle-of-night waking present",
+      "lightCircadian": "Outdoor < 1h limits vit-D synthesis",
+      "stress": "Startup pressure + financial stack",
+      "loveLife": "Mismatched libido worth open conversation",
+      "environment": "Boulder altitude, seasonal smoke, agriculture, and home EMF captured"
+    },
+    "cardSummaries": {
+      "healthGoals": "Balance lipid-lowering benefit, tolerability, glucose monitoring and sustainable recovery with clinician follow-up.",
+      "diagnoses": "Atorvastatin is prescribed for primary prevention after persistent high LDL/ApoB and family-history review. No personal cardiovascular event or diabetes diagnosis. Mild intermittent thigh aches after cycling have no established cause; no weakness or dark urine was reported, and CK is within range. Prescriber follow-up is planned.",
+      "diet": "Mediterranean, seed-oil-free 16:8 pattern with 1.6–2.2 g/kg/day protein, 2–3 L/day fluids, and reduced refined carbohydrates.",
+      "exercise": "Strength training three times weekly, zone 2 cycling and walking. Cycling volume increased around the onset of intermittent thigh aches. Symptoms improve with recovery days; exercise and medication remain alternative explanations under clinician review.",
+      "sleepRest": "Usually sleeps seven to eight hours with fair quality and a variable schedule. Daytime sleepiness occurs sometimes; apnea is not suspected.",
+      "lightCircadian": "Gets brief morning outdoor light but spends under an hour outside and eight to twelve hours on screens.",
+      "stress": "Long-term work, health, and financial stress is currently moderate and improving with exercise, nature, and breathing practices.",
+      "loveLife": "Married and generally satisfied, with a modest decrease from usual libido and some concern about differences in desire.",
+      "environment": "Boulder-area suburban home at moderate altitude with reverse-osmosis water and HEPA filtration; seasonal wildfire and nearby agricultural exposures are recorded."
+    }
+  }
+}

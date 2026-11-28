@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "description": "Action spectra for biological response channels. Pinned to specific published references. Each entry maps wavelength (nm) → relative weighting (0-1).",
+  "references": {
+    "cie_erythemal": "CIE 174:2006 / McKinlay-Diffey 1987 — erythemal action spectrum (skin reddening / DNA damage proxy)",
+    "cie_vitamin_d": "CIE 174:2006 — vitamin D3 production action spectrum (7-DHC photoisomerization, MacLaughlin 1982)",
+    "cie_melanopic": "CIE S 026:2018 — melanopic photopic / ipRGC sensitivity, peaks 480nm",
+    "opn3_uva": "Regazzetti et al. 2018 (J Invest Dermatol) — OPN3 UVA response in dermal fibroblasts",
+    "opn5_violet": "Buhr et al. 2019 — OPN5 short-wavelength sensitivity, dual peak ~380nm + ~471nm",
+    "cco_pbm": "Karu 1999 / Hamblin 2018 — cytochrome-c oxidase action spectrum, peaks at 620, 670, 760, 830nm",
+    "no_release": "Liu et al. 2014 (J Invest Dermatol) / Oplander 2009 — UVA-induced cutaneous NO release (photolabile RSNO + nitrite decomposition)"
+  },
+  "channels": {
+    "vitamin_d": {
+      "id": 1,
+      "label": "Vitamin D synthesis",
+      "spectrum": "UVB 290-315nm",
+      "ref": "cie_vitamin_d",
+      "notes": "Photochemical (not receptor-mediated). 7-DHC → previtD3. Saturates ~1 MED, reverses to inert tachysterol/lumisterol with continued exposure."
+    },
+    "pomc": {
+      "id": 2,
+      "label": "POMC / melanocortin",
+      "spectrum": "UVB+UVA 280-400nm",
+      "ref": "cie_erythemal",
+      "notes": "UV-responsive POMC and melanocortin signaling. The erythemal action spectrum is only a coarse exposure proxy; downstream response is not measured."
+    },
+    "no_cv": {
+      "id": 3,
+      "label": "NO / cardiovascular",
+      "spectrum": "UVA 315-400nm",
+      "ref": "no_release",
+      "notes": "Photolabile cutaneous nitrite + S-nitrosothiol decomposition releases NO. NOS-independent. Peak ~330-360nm."
+    },
+    "violet_eye": {
+      "id": 4,
+      "label": "Violet / outdoor-eye signal",
+      "spectrum": "360-400nm",
+      "ref": "opn5_violet",
+      "notes": "Exploratory violet-light/OPN5 hypothesis. Human evidence is stronger for time outdoors than for a wavelength-specific eye dose."
+    },
+    "circadian": {
+      "id": 5,
+      "label": "Circadian (melanopic)",
+      "spectrum": "460-490nm + broadband CCT",
+      "ref": "cie_melanopic",
+      "notes": "Melanopsin/ipRGC-related input represented with CIE S 026:2018 sensitivity. This is a modeled signal, not calibrated α-opic metrology or a daily target."
+    },
+    "nir_solar": {
+      "id": 6,
+      "label": "Mitochondrial (NIR-solar broadband)",
+      "spectrum": "600-1400nm",
+      "ref": "cco_pbm",
+      "notes": "Broad red/near-infrared input motivated by published photobiology research. Tissue penetration and window transmission vary; no biological completion target is inferred."
+    },
+    "pbm_red": {
+      "id": 7,
+      "label": "PBM red (narrowband)",
+      "spectrum": "600-700nm",
+      "ref": "cco_pbm",
+      "notes": "Narrowband artificial only — therapy panel input. Separate from NIR-solar because tissue depth + receptor coverage differ."
+    },
+    "pbm_nir": {
+      "id": 8,
+      "label": "PBM near-IR (narrowband)",
+      "spectrum": "700-1100nm",
+      "ref": "cco_pbm",
+      "notes": "Narrowband artificial only. 810/850nm typical panels. Deeper penetration than red."
+    }
+  },
+  "deficit_axes": {
+    "d1_sleep_darkness": {
+      "label": "Sleep-time darkness",
+      "target": "Context only: record qualitative darkness or a calibrated meter reading",
+      "rationale": "Night light can affect sleep and circadian signaling, but a camera estimate is not a hormone measurement and no universal app threshold is inferred."
+    },
+    "d2_daylight_deficit": {
+      "label": "Daytime indoor-light deficit",
+      "target": "Context only: record daylight access, timing, and measurement basis",
+      "rationale": "Ordinary lux is not melanopic EDI, and the app does not turn a spot reading into a universal daylight quota."
+    },
+    "d3_junk_light_contamination": {
+      "label": "Spectrum and flicker context",
+      "target": "Context only: note bright, close, flickering, or late-evening sources",
+      "rationale": "Spectrum, brightness, flicker, timing, and distance are separate inputs. A source label alone does not establish harm or a biological dose."
+    }
+  },
+  "_action_spectra_full": "Full per-nm action spectra arrays embedded into js/sun-spectrum.js to keep this JSON small. The references above are the source-of-truth citations; the numeric tables are versioned alongside the model."
+}

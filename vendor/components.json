@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 1,
+  "components": [
+    {
+      "name": "chart.js",
+      "version": "4.4.7",
+      "purl": "pkg:npm/chart.js@4.4.7",
+      "license": "MIT",
+      "source": "https://github.com/chartjs/Chart.js",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/chart.min.js"
+      ]
+    },
+    {
+      "name": "pdfjs-dist",
+      "version": "4.10.38",
+      "purl": "pkg:npm/pdfjs-dist@4.10.38",
+      "license": "Apache-2.0",
+      "source": "https://github.com/mozilla/pdf.js",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/pdf.min.mjs",
+        "vendor/pdf.worker.min.mjs"
+      ]
+    },
+    {
+      "name": "mammoth",
+      "version": "1.13.0",
+      "purl": "pkg:npm/mammoth@1.13.0",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/mwilliamson/mammoth.js",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/mammoth.browser.min.js"
+      ]
+    },
+    {
+      "name": "jszip",
+      "version": "3.10.1",
+      "purl": "pkg:npm/jszip@3.10.1",
+      "license": "MIT",
+      "source": "https://github.com/Stuk/jszip",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/jszip.min.js"
+      ]
+    },
+    {
+      "name": "@cashu/cashu-ts",
+      "version": "4.11.0",
+      "purl": "pkg:npm/%40cashu/cashu-ts@4.11.0",
+      "license": "MIT",
+      "source": "https://github.com/cashubtc/cashu-ts",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/cashu-ts.js"
+      ]
+    },
+    {
+      "name": "qrcode-generator",
+      "version": "1.4.4",
+      "purl": "pkg:npm/qrcode-generator@1.4.4",
+      "license": "MIT",
+      "source": "https://github.com/kazuhikoarase/qrcode-generator",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/qrcode-generator.js"
+      ]
+    },
+    {
+      "name": "venice-e2ee",
+      "version": "0.5.3",
+      "purl": "pkg:github/elkimek/venice-e2ee@0.5.3",
+      "license": "GPL-3.0-only",
+      "source": "https://github.com/elkimek/venice-e2ee",
+      "monitoring": "sbom-only",
+      "files": [
+        "vendor/venice-e2ee.js",
+        "vendor/venice-nvidia.js"
+      ]
+    },
+    {
+      "name": "@phala/dcap-qvl",
+      "version": "0.6.3",
+      "purl": "pkg:npm/%40phala/dcap-qvl@0.6.3",
+      "license": "Apache-2.0",
+      "source": "https://github.com/Phala-Network/dcap-qvl",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/venice-dcap.js"
+      ]
+    },
+    {
+      "name": "tinfoil",
+      "version": "1.2.1",
+      "purl": "pkg:npm/tinfoil@1.2.1",
+      "license": "AGPL-3.0-or-later",
+      "source": "https://github.com/tinfoilsh/tinfoil-js",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/tinfoil-browser.js"
+      ]
+    },
+    {
+      "name": "ehbp",
+      "version": "0.3.2",
+      "purl": "pkg:npm/ehbp@0.3.2",
+      "license": "MIT",
+      "source": "https://github.com/tinfoilsh/encrypted-http-body-protocol",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/ehbp-browser.js"
+      ]
+    },
+    {
+      "name": "@evolu/common",
+      "version": "7.4.1",
+      "purl": "pkg:npm/%40evolu/common@7.4.1",
+      "license": "MIT",
+      "source": "https://github.com/evoluhq/evolu",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/evolu/evolu-bundle.js",
+        "vendor/evolu/Db.worker.js"
+      ]
+    },
+    {
+      "name": "@evolu/common v8 candidate",
+      "version": "8.7.0",
+      "purl": "pkg:npm/%40evolu/common@8.7.0",
+      "license": "MIT",
+      "source": "https://github.com/evoluhq/evolu",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/evolu8/evolu-bundle.js"
+      ]
+    },
+    {
+      "name": "@evolu/web v8 candidate",
+      "version": "3.1.0",
+      "purl": "pkg:npm/%40evolu/web@3.1.0",
+      "license": "MIT",
+      "source": "https://github.com/evoluhq/evolu",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/evolu8/Db.worker.js",
+        "vendor/evolu8/Shared.worker.js"
+      ]
+    },
+    {
+      "name": "@evolu/sqlite-wasm v8 candidate",
+      "version": "2.2.4",
+      "purl": "pkg:npm/%40evolu/sqlite-wasm@2.2.4",
+      "license": "Apache-2.0",
+      "source": "https://github.com/evoluhq/sqlite-wasm-cipher",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/evolu8/sqlite3-bundler-friendly.mjs",
+        "vendor/evolu8/sqlite3-opfs-async-proxy.js",
+        "vendor/evolu8/sqlite3-worker1-bundler-friendly.mjs",
+        "vendor/evolu8/sqlite3.wasm"
+      ]
+    },
+    {
+      "name": "SQLite",
+      "version": "3.50.4",
+      "purl": "pkg:generic/sqlite@3.50.4",
+      "license": "Public Domain",
+      "source": "https://www.sqlite.org/",
+      "monitoring": "sbom-only",
+      "files": [
+        "vendor/evolu/sqlite3-bundler-friendly.mjs",
+        "vendor/evolu/sqlite3-opfs-async-proxy.js",
+        "vendor/evolu/sqlite3-worker1-bundler-friendly.mjs",
+        "vendor/evolu/sqlite3.wasm"
+      ]
+    },
+    {
+      "name": "Inter",
+      "license": "OFL-1.1",
+      "source": "https://github.com/rsms/inter",
+      "monitoring": "asset-only",
+      "files": [
+        "vendor/fonts/inter-*.woff2"
+      ]
+    },
+    {
+      "name": "Outfit",
+      "license": "OFL-1.1",
+      "source": "https://github.com/Outfit/Outfit-Fonts",
+      "monitoring": "asset-only",
+      "files": [
+        "vendor/fonts/outfit-*.woff2"
+      ]
+    },
+    {
+      "name": "JetBrains Mono",
+      "license": "OFL-1.1",
+      "source": "https://github.com/JetBrains/JetBrainsMono",
+      "monitoring": "asset-only",
+      "files": [
+        "vendor/fonts/jetbrains-mono-*.woff2"
+      ]
+    },
+    {
+      "name": "VT323",
+      "license": "OFL-1.1",
+      "source": "https://github.com/phoikoi/VT323",
+      "monitoring": "asset-only",
+      "files": [
+        "vendor/fonts/vt323-*.woff2"
+      ]
+    },
+    {
+      "name": "@noble/curves",
+      "version": "2.2.0",
+      "purl": "pkg:npm/%40noble/curves@2.2.0",
+      "license": "MIT",
+      "source": "https://github.com/paulmillr/noble-curves",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/routstr-crypto.js"
+      ]
+    },
+    {
+      "name": "@evolu/common v8",
+      "version": "8.24.1",
+      "purl": "pkg:npm/%40evolu/common@8.24.1",
+      "license": "MIT",
+      "source": "https://github.com/evoluhq/evolu",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/evolu8/v8.24.1-web3.6.5/evolu-bundle.js"
+      ]
+    },
+    {
+      "name": "@evolu/web v8",
+      "version": "3.6.5",
+      "purl": "pkg:npm/%40evolu/web@3.6.5",
+      "license": "MIT",
+      "source": "https://github.com/evoluhq/evolu",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/evolu8/v8.24.1-web3.6.5/Db.worker.js",
+        "vendor/evolu8/v8.24.1-web3.6.5/Shared.worker.js"
+      ]
+    },
+    {
+      "name": "@evolu/sqlite-wasm v8",
+      "version": "3.54.1-build3",
+      "purl": "pkg:npm/%40evolu/sqlite-wasm@3.54.1-build3",
+      "license": "MIT",
+      "source": "https://github.com/evoluhq/evolu",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/evolu8/v8.24.1-web3.6.5/sqlite3.wasm",
+        "vendor/evolu8/v8.24.1-web3.6.5/LICENSE",
+        "vendor/evolu8/v8.24.1-web3.6.5/THIRD_PARTY_NOTICES.md"
+      ]
+    },
+    {
+      "name": "@noble/hashes",
+      "version": "2.2.0",
+      "purl": "pkg:npm/%40noble/hashes@2.2.0",
+      "license": "MIT",
+      "source": "https://github.com/paulmillr/noble-hashes",
+      "monitoring": "github-advisory",
+      "files": [
+        "vendor/sha256.js"
+      ]
+    }
+  ],
+  "projectFiles": [
+    "vendor/bip39-minimal.js",
+    "vendor/bip39-minimal.ts",
+    "vendor/chartjs-adapter-native.js",
+    "vendor/chartjs-adapter-native.ts",
+    "vendor/ehbp-browser.d.ts",
+    "vendor/ppq-private-tee.js",
+    "vendor/ppq-private-tee.ts",
+    "vendor/routstr-crypto.d.ts",
+    "vendor/sha256.d.ts",
+    "vendor/tinfoil-browser.d.ts",
+    "vendor/venice-dcap.d.ts",
+    "vendor/venice-e2ee.d.ts",
+    "vendor/venice-nvidia.d.ts"
+  ],
+  "metadataFiles": [
+    "vendor/browser-vendors.json",
+    "vendor/components.json",
+    "vendor/evolu8/manifest.json",
+    "vendor/fonts/fonts.css",
+    "vendor/fonts/OFL.txt",
+    "vendor/evolu8/v8.24.1-web3.6.5/manifest.json"
+  ]
+}
